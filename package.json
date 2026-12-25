@@ -1,0 +1,6 @@
+{
+  "name": "biohub-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "바이오허브 BioHub — 생명과학 뉴스·실험Q&A·Bio마켓 포털 (Vercel 정적 배포용)"
+}
