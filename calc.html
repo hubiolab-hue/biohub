@@ -1,0 +1,1689 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>실험실 필수 계산기 5종 | 몰농도·희석·RCF·PCR·OD260 - 바이오허브</title>
+<meta name="description" content="실험실에서 바로 쓰는 무료 계산기 5종. 희석(C₁V₁=C₂V₂), 몰농도·시약 질량, 원심분리 RPM↔RCF(×g), PCR 마스터믹스, OD260 핵산 농도·nM 변환을 설치 없이 계산합니다. 시약·소모품·장비 견적은 래빗랩스(010-6610-2589, rabbitlabs808@gmail.com)와 랩프라우드 카탈로그에서 안내합니다.">
+<meta name="keywords" content="실험실 계산기, 몰농도 계산기, 희석 계산기, C1V1=C2V2, RCF 계산기, RPM RCF 변환, 원심분리 계산기, PCR 마스터믹스 계산기, OD260, 핵산 농도 계산기, dsDNA, ssDNA, RNA 정량, nM 변환, 랩프라우드, 래빗랩스, 바이오허브, BioHub">
+<meta name="author" content="래빗랩스">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E4D92" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://biohub-three.vercel.app/calc.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바이오허브 BioHub">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="실험실 필수 계산기 5종 | 몰농도·희석·RCF·PCR·OD260 - 바이오허브">
+<meta property="og:description" content="희석·몰농도·원심분리 RPM↔RCF·PCR 마스터믹스·OD260 핵산 농도를 브라우저에서 무료로 계산하세요. 랩프라우드 카탈로그·래빗랩스 견적 연결.">
+<meta property="og:url" content="https://biohub-three.vercel.app/calc.html">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="실험실 필수 계산기 5종 | 몰농도·희석·RCF·PCR·OD260 - 바이오허브">
+<meta name="twitter:description" content="희석·몰농도·RPM↔RCF·PCR 마스터믹스·OD260 농도를 무료로 바로 계산하세요.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "실험실 필수 계산기 5종 - 바이오허브",
+  "url": "https://biohub-three.vercel.app/calc.html",
+  "description": "희석(C₁V₁=C₂V₂), 몰농도·시약 질량(m = C × V × MW), 원심분리 RPM↔RCF(×g), PCR 마스터믹스, OD260 핵산 농도·단위 변환을 제공하는 무료 실험실 계산기입니다.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any (웹 브라우저)",
+  "browserRequirements": "JavaScript 필요",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "featureList": [
+    "희석 계산기 (C₁V₁ = C₂V₂)",
+    "몰농도 / 시약 질량 계산기 (m = C × V × MW)",
+    "원심분리 RPM ↔ RCF(×g) 변환기",
+    "PCR 마스터믹스 계산기",
+    "OD260 핵산 농도 및 단위 변환기"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "래빗랩스",
+    "alternateName": "RabbitLabs",
+    "url": "https://labproud-shop.vercel.app/",
+    "telephone": "+82-10-6610-2589",
+    "email": "rabbitlabs808@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "경기도 성남시 수정구 고등동 603, B156호",
+      "addressLocality": "성남시",
+      "addressRegion": "경기도",
+      "addressCountry": "KR"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "래빗랩스",
+  "alternateName": "RabbitLabs",
+  "url": "https://labproud-shop.vercel.app/",
+  "telephone": "+82-10-6610-2589",
+  "email": "rabbitlabs808@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "경기도 성남시 수정구 고등동 603, B156호",
+    "addressLocality": "성남시",
+    "addressRegion": "경기도",
+    "addressCountry": "KR"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+82-10-6610-2589",
+    "email": "rabbitlabs808@gmail.com",
+    "contactType": "sales",
+    "areaServed": "KR",
+    "availableLanguage": "ko"
+  }
+}
+</script>
+<!-- Vercel Web Analytics (free Hobby plan) -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<style>
+  :root {
+    --ground: #F4F6F9;
+    --card: #FFFFFF;
+    --fill: #EEF1F5;
+    --text: #111318;
+    --quiet: #5E6673;
+    --faint: #8C95A4;
+    --key: #0E4D92;
+    --key-soft: rgba(14, 77, 146, 0.10);
+    --on-key: #FFFFFF;
+    --teal: #0B7A75;
+    --teal-soft: rgba(11, 122, 117, 0.11);
+    --amber: #B45309;
+    --amber-soft: rgba(180, 83, 9, 0.11);
+    --red: #C0392B;
+    --red-soft: rgba(192, 57, 43, 0.10);
+    --green: #15803D;
+    --green-soft: rgba(21, 128, 61, 0.10);
+    --line: rgba(17, 19, 24, 0.08);
+    --shadow: 0 8px 28px rgba(0, 0, 0, 0.14);
+    --radius-card: 18px;
+    --radius-sm: 12px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #0F1116;
+      --card: #181B22;
+      --fill: rgba(255, 255, 255, 0.075);
+      --text: #F2F4F8;
+      --quiet: #A9B1BE;
+      --faint: #778091;
+      --key: #5B9DF9;
+      --key-soft: rgba(91, 157, 249, 0.16);
+      --on-key: #0C1118;
+      --teal: #4ECDC4;
+      --teal-soft: rgba(78, 205, 196, 0.16);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.16);
+      --red: #F87171;
+      --red-soft: rgba(248, 113, 113, 0.16);
+      --green: #4ADE80;
+      --green-soft: rgba(74, 222, 128, 0.15);
+      --line: rgba(255, 255, 255, 0.08);
+      --shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--text);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+    line-height: 1.5;
+  }
+
+  a { color: inherit; }
+  button, input, select { font-family: inherit; font-size: inherit; color: inherit; }
+  button { cursor: pointer; border: none; background: none; padding: 0; }
+  button:active, .btn:active, a.btn:active { transform: scale(0.97); }
+  button, a, .btn { transition: transform 120ms ease-out, opacity 140ms ease-out, box-shadow 140ms ease-out; }
+
+  svg.glyph {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  :focus-visible { outline: 2px solid var(--key); outline-offset: 2px; }
+
+  /* ---------- Header ---------- */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--ground) 90%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 16px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    min-width: 0;
+  }
+  .brand .brand-pic { width: 30px; height: 30px; color: var(--key); }
+  .brand-title { font-size: 18px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; }
+  .brand-title .en { font-weight: 600; color: var(--key); font-size: 14.5px; }
+  .brand-sub { font-size: 11px; color: var(--quiet); font-weight: 500; margin-top: 2px; }
+
+  .site-nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--quiet);
+    text-decoration: none;
+    white-space: nowrap;
+    min-height: 38px;
+  }
+  .site-nav a:hover { background: var(--fill); color: var(--text); }
+  .site-nav a[aria-current="page"] { background: var(--key-soft); color: var(--key); font-weight: 700; }
+  .site-nav a.ext { color: var(--teal); font-weight: 700; }
+  .site-nav a .glyph { width: 14px; height: 14px; }
+
+  /* ---------- Layout ---------- */
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px 32px; }
+
+  .page-head { padding: 22px 2px 4px; }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--key-soft);
+    color: var(--key);
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  .eyebrow.light { background: rgba(255, 255, 255, 0.16); color: #FFFFFF; }
+  .page-head h1 {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    margin: 10px 0 8px;
+    text-wrap: balance;
+  }
+  .page-head .lead { margin: 0; color: var(--quiet); font-size: 13.5px; line-height: 1.62; max-width: 720px; }
+  .page-head .lead strong { color: var(--text); font-weight: 700; }
+
+  /* ---------- Calculator Tabs ---------- */
+  .calc-tabs {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 14px 0 6px;
+    margin: 0 -2px;
+  }
+  .calc-tabs::-webkit-scrollbar { display: none; }
+  .calc-tab {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 42px;
+    padding: 0 14px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    color: var(--quiet);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .calc-tab .glyph { width: 16px; height: 16px; }
+  .calc-tab:hover { color: var(--text); }
+  .calc-tab[aria-selected="true"] {
+    background: var(--key);
+    border-color: var(--key);
+    color: var(--on-key);
+    font-weight: 700;
+  }
+  .calc-tab .num { font-size: 11px; font-weight: 800; opacity: 0.72; }
+
+  /* ---------- Panels & Cards ---------- */
+  .calc-panel { display: none; padding-top: 8px; }
+  .calc-panel.active { display: block; }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    align-items: start;
+  }
+  .card {
+    background: var(--card);
+    border-radius: var(--radius-card);
+    padding: 17px 16px;
+    min-width: 0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.035);
+  }
+  .calc-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .calc-num {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: var(--key-soft);
+    color: var(--key);
+    font-size: 13px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .calc-head h2 { font-size: 17px; font-weight: 800; letter-spacing: -0.02em; margin: 0; line-height: 1.25; }
+  .calc-head .formula-tag {
+    display: inline-block;
+    margin: 3px 0 0;
+    font-size: 12px;
+    color: var(--teal);
+    font-weight: 700;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  .calc-desc { font-size: 12.5px; color: var(--quiet); line-height: 1.55; margin: 0 0 14px; }
+
+  /* ---------- Fields ---------- */
+  .field { margin-bottom: 12px; }
+  .field > label, .field-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--quiet);
+    margin-bottom: 5px;
+  }
+  .control { display: flex; gap: 7px; align-items: stretch; }
+  .control input { flex: 1.25 1 0; min-width: 0; }
+  .select-wrap { position: relative; flex: 1 1 0; min-width: 96px; }
+  .select-wrap select { width: 100%; padding-right: 30px; appearance: none; -webkit-appearance: none; }
+  .select-wrap::after {
+    content: "";
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    border-right: 1.8px solid var(--quiet);
+    border-bottom: 1.8px solid var(--quiet);
+    transform: translateY(-70%) rotate(45deg);
+    pointer-events: none;
+  }
+  input[type="number"], input[type="text"], select {
+    height: 46px;
+    width: 100%;
+    border-radius: 12px;
+    background: var(--fill);
+    border: 1.5px solid transparent;
+    padding: 0 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    outline: none;
+    min-width: 0;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+  input::placeholder { color: var(--faint); font-weight: 500; }
+  input:hover, select:hover { border-color: var(--line); }
+  input:focus, select:focus { border-color: var(--key); box-shadow: 0 0 0 3px var(--key-soft); background: var(--card); }
+  input:disabled, select:disabled { opacity: 0.5; cursor: not-allowed; }
+  input::-webkit-outer-spin-button, input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  input[type="number"] { -moz-appearance: textfield; }
+
+  .field-hint { font-size: 11.5px; color: var(--faint); line-height: 1.55; margin: 2px 0 0; }
+
+  /* ---------- Presets / Segments ---------- */
+  .presets { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .preset {
+    min-height: 32px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    background: var(--fill);
+    border: 1px solid transparent;
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .preset:hover { border-color: var(--key); color: var(--key); }
+  .preset.active { background: var(--key-soft); border-color: var(--key); color: var(--key); font-weight: 700; }
+  .presets-label { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin: 12px 0 0; }
+
+  .seg { display: inline-flex; background: var(--fill); border-radius: 12px; padding: 3px; gap: 2px; width: 100%; }
+  .seg button {
+    flex: 1 1 0;
+    min-height: 40px;
+    border-radius: 9px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--quiet);
+    white-space: nowrap;
+    padding: 0 8px;
+  }
+  .seg button[aria-pressed="true"] { background: var(--card); color: var(--key); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.10); }
+
+  .check-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .check {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 38px;
+    padding: 0 12px;
+    border-radius: 10px;
+    background: var(--fill);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+  }
+  .check input[type="checkbox"] {
+    -webkit-appearance: auto;
+    appearance: auto;
+    width: 17px;
+    height: 17px;
+    margin: 0;
+    padding: 0;
+    accent-color: var(--key);
+    border-radius: 4px;
+  }
+
+  /* ---------- Result Card ---------- */
+  .calc-result { display: flex; flex-direction: column; }
+  .result-label { font-size: 12px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .result-main { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; margin: 4px 0 2px; }
+  .result-value {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    color: var(--key);
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+  }
+  .result-unit { font-size: 15px; font-weight: 700; color: var(--quiet); }
+  .result-sub { font-size: 12.5px; color: var(--quiet); margin: 0 0 4px; line-height: 1.5; }
+
+  .result-rows { display: grid; gap: 7px; margin-top: 12px; }
+  .result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    background: var(--fill);
+    border-radius: 12px;
+    padding: 10px 12px;
+  }
+  .result-row .k { font-size: 12.5px; color: var(--quiet); font-weight: 600; }
+  .result-row .v { font-size: 15px; font-weight: 800; color: var(--text); text-align: right; overflow-wrap: anywhere; }
+  .result-row.highlight { background: var(--teal-soft); }
+  .result-row.highlight .v { color: var(--teal); }
+
+  .formula {
+    font-size: 12px;
+    color: var(--quiet);
+    background: var(--fill);
+    border-radius: 10px;
+    padding: 9px 11px;
+    margin-top: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .err {
+    background: var(--red-soft);
+    color: var(--red);
+    border-radius: 10px;
+    padding: 9px 11px;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-top: 10px;
+  }
+  .err[hidden] { display: none; }
+  .warn {
+    background: var(--amber-soft);
+    color: var(--amber);
+    border-radius: 10px;
+    padding: 9px 11px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-top: 10px;
+  }
+  .warn[hidden] { display: none; }
+
+  /* ---------- PCR Table ---------- */
+  .pcr-summary { font-size: 13px; font-weight: 700; color: var(--text); margin: 4px 0 0; line-height: 1.5; }
+  .pcr-table-wrap { margin-top: 12px; border-radius: 12px; overflow: hidden; background: var(--fill); }
+  .pcr-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .pcr-table th, .pcr-table td { padding: 9px 11px; text-align: right; border-bottom: 1px solid var(--line); }
+  .pcr-table th { font-size: 11.5px; font-weight: 700; color: var(--quiet); background: var(--fill); white-space: nowrap; }
+  .pcr-table th:first-child, .pcr-table td:first-child { text-align: left; }
+  .pcr-table td { font-weight: 700; color: var(--text); }
+  .pcr-table td.pcr-name { font-weight: 600; color: var(--text); }
+  .pcr-table tr:last-child td { border-bottom: none; }
+  .pcr-table tr.pcr-total td { background: var(--teal-soft); color: var(--teal); font-weight: 800; }
+
+  /* ---------- B2B Box ---------- */
+  .biz-box {
+    margin-top: 14px;
+    border-radius: 14px;
+    padding: 13px;
+    background: linear-gradient(135deg, var(--key-soft), var(--teal-soft));
+    border: 1px solid var(--line);
+  }
+  .biz-tag {
+    display: inline-flex;
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--teal);
+    background: var(--card);
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-bottom: 7px;
+  }
+  .biz-text { font-size: 12.5px; line-height: 1.55; color: var(--text); margin: 0 0 10px; }
+  .biz-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 40px;
+    padding: 8px 13px;
+    border-radius: 11px;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    line-height: 1.25;
+  }
+  .btn .glyph { width: 14px; height: 14px; }
+  .btn-catalog { background: var(--key); color: var(--on-key); }
+  .btn-catalog:hover { opacity: 0.92; }
+  .btn-ghost { background: var(--card); color: var(--text); border: 1px solid var(--line); }
+  .btn-ghost:hover { border-color: var(--key); color: var(--key); }
+  .btn-light { background: #FFFFFF; color: #0E4D92; }
+  .btn-outline-light { background: rgba(255, 255, 255, 0.10); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.38); }
+
+  /* ---------- Partner / Contact ---------- */
+  .partner { margin-top: 24px; }
+  .partner-card {
+    border-radius: 20px;
+    padding: 20px 18px;
+    color: #FFFFFF;
+    background-color: #102542;
+    background-image:
+      radial-gradient(120% 130% at 10% 0%, rgba(64, 140, 214, 0.72) 0%, rgba(64, 140, 214, 0) 58%),
+      radial-gradient(110% 120% at 100% 100%, rgba(15, 150, 160, 0.70) 0%, rgba(15, 150, 160, 0) 62%),
+      linear-gradient(135deg, #0B2340 0%, #0E4D92 52%, #0B6C7E 100%);
+    display: grid;
+    gap: 16px;
+  }
+  .partner-copy h2 { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.32; margin: 10px 0 6px; text-wrap: balance; }
+  .partner-copy p { font-size: 13px; line-height: 1.62; color: rgba(255, 255, 255, 0.84); margin: 0 0 14px; }
+  .partner-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .partner-contact {
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+    padding: 13px 14px;
+    display: grid;
+    gap: 8px;
+    align-content: start;
+  }
+  .pc-row { display: flex; gap: 10px; align-items: baseline; font-size: 13px; line-height: 1.5; color: rgba(255, 255, 255, 0.94); }
+  .pc-label { flex: 0 0 48px; font-size: 11.5px; font-weight: 700; color: rgba(255, 255, 255, 0.62); }
+  .pc-row a { color: #FFFFFF; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
+  .foot { margin-top: 24px; padding: 16px 2px 4px; border-top: 1px solid var(--line); font-size: 12px; color: var(--quiet); line-height: 1.7; }
+  .foot p { margin: 0 0 6px; }
+  .foot-links a { color: var(--key); font-weight: 600; text-decoration: none; }
+  .foot-note { color: var(--faint); }
+
+  @media (min-width: 700px) {
+    .card { padding: 20px; }
+    .partner-card { grid-template-columns: 1.25fr 1fr; align-items: center; padding: 24px 24px; gap: 22px; }
+  }
+  @media (min-width: 860px) {
+    .topbar-inner { padding: 12px 24px; }
+    .wrap { padding: 0 24px 40px; }
+    .page-head { padding: 28px 2px 6px; }
+    .page-head h1 { font-size: 34px; }
+    .page-head .lead { font-size: 14.5px; }
+    .calc-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 18px; }
+    .result-value { font-size: 40px; }
+    .calc-result { position: sticky; top: 78px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Inline SVG Sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ic-microscope" viewBox="0 0 24 24"><path d="M14.5 3.5h5"/><path d="M17 3.5v4.5"/><path d="M11.5 8H19l1.5 4.5h-9.5z"/><path d="M10.5 12.5v4.5"/><path d="M6 20.5h12"/><path d="M8.7 20.5a5.6 5.6 0 0 1 8.3-4.9"/></symbol>
+    <symbol id="ic-drop" viewBox="0 0 24 24"><path d="M12 3c3 4 5.5 7 5.5 10.2A5.5 5.5 0 0 1 12 18.7a5.5 5.5 0 0 1-5.5-5.5C6.5 10 9 7 12 3z"/><path d="M9.8 13.4a2.4 2.4 0 0 0 2.2 2.2"/></symbol>
+    <symbol id="ic-flask" viewBox="0 0 24 24"><path d="M9 3h6M10.5 3v5.4L5.6 18a2 2 0 0 0 1.7 3h9.4a2 2 0 0 0 1.7-3l-4.9-9.6V3"/><path d="M7.5 15h9"/></symbol>
+    <symbol id="ic-centrifuge" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20.5 4v4.3h-4.3"/><circle cx="12" cy="12" r="2.2"/></symbol>
+    <symbol id="ic-dna" viewBox="0 0 24 24"><path d="M7 4c0 4 10 4 10 8s-10 4-10 8M17 4c0 4-10 4-10 8s10 4 10 8M8 7h8M8 17h8M9.5 12h5"/></symbol>
+    <symbol id="ic-uv" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/></symbol>
+    <symbol id="ic-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></symbol>
+    <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  </defs>
+</svg>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/" aria-label="바이오허브 BioHub 홈">
+      <svg class="glyph brand-pic" aria-hidden="true"><use href="#ic-microscope"></use></svg>
+      <span>
+        <span class="brand-title">바이오허브 <span class="en">BioHub</span></span>
+        <span class="brand-sub" style="display:block;">생명과학 뉴스 · 실험Q&amp;A · Bio마켓 · 실험실 계산기</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/">바이오허브 홈</a>
+      <a href="/calc.html" aria-current="page">실험실 계산기</a>
+      <a class="ext" href="https://labproud-shop.vercel.app/" target="_blank" rel="noopener">랩프라우드 카탈로그 <svg class="glyph" aria-hidden="true"><use href="#ic-external"></use></svg></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <header class="page-head">
+    <span class="eyebrow"><svg class="glyph" style="width:13px;height:13px;" aria-hidden="true"><use href="#ic-flask"></use></svg> 무료 실험실 도구</span>
+    <h1>실험실 필수 계산기 5종</h1>
+    <p class="lead">희석·몰농도·원심분리 RCF·PCR 마스터믹스·OD260 핵산 정량을 브라우저에서 바로 계산하세요. <strong>설치 없이 무료</strong>이며, 입력한 값은 서버로 전송되지 않고 화면에서만 계산됩니다.</p>
+  </header>
+
+  <div class="calc-tabs" role="tablist" aria-label="계산기 선택">
+    <button class="calc-tab" id="tab-dilution" role="tab" aria-selected="true" aria-controls="panel-dilution" data-calc="dilution">
+      <svg class="glyph" aria-hidden="true"><use href="#ic-drop"></use></svg><span class="num">01</span> 희석 <span class="num">C₁V₁=C₂V₂</span>
+    </button>
+    <button class="calc-tab" id="tab-molarity" role="tab" aria-selected="false" aria-controls="panel-molarity" data-calc="molarity" tabindex="-1">
+      <svg class="glyph" aria-hidden="true"><use href="#ic-flask"></use></svg><span class="num">02</span> 몰농도·질량
+    </button>
+    <button class="calc-tab" id="tab-rcf" role="tab" aria-selected="false" aria-controls="panel-rcf" data-calc="rcf" tabindex="-1">
+      <svg class="glyph" aria-hidden="true"><use href="#ic-centrifuge"></use></svg><span class="num">03</span> RPM↔RCF
+    </button>
+    <button class="calc-tab" id="tab-pcr" role="tab" aria-selected="false" aria-controls="panel-pcr" data-calc="pcr" tabindex="-1">
+      <svg class="glyph" aria-hidden="true"><use href="#ic-dna"></use></svg><span class="num">04</span> PCR 마스터믹스
+    </button>
+    <button class="calc-tab" id="tab-od260" role="tab" aria-selected="false" aria-controls="panel-od260" data-calc="od260" tabindex="-1">
+      <svg class="glyph" aria-hidden="true"><use href="#ic-uv"></use></svg><span class="num">05</span> OD260 핵산
+    </button>
+  </div>
+
+  <!-- 01 희석 -->
+  <section class="calc-panel active" id="panel-dilution" role="tabpanel" aria-labelledby="tab-dilution">
+    <div class="calc-grid">
+      <div class="card">
+        <div class="calc-head">
+          <span class="calc-num">01</span>
+          <div>
+            <h2>희석 계산기</h2>
+            <p class="formula-tag">C₁V₁ = C₂V₂</p>
+          </div>
+        </div>
+        <p class="calc-desc">원액(Stock)을 원하는 농도와 부피로 희석할 때, 넣을 원액 부피와 추가할 용매 부피를 계산합니다.</p>
+        <div class="field">
+          <label for="dilC1">원액 농도 (C₁)</label>
+          <div class="control">
+            <input id="dilC1" type="number" inputmode="decimal" step="any" min="0" value="1" placeholder="예: 1">
+            <div class="select-wrap">
+              <select id="dilC1u" aria-label="원액 농도 단위">
+                <option value="M" selected>M</option>
+                <option value="mM">mM</option>
+                <option value="uM">µM</option>
+                <option value="nM">nM</option>
+                <option value="pct">%</option>
+                <option value="mgmL">mg/mL</option>
+                <option value="ugmL">µg/mL</option>
+                <option value="nguL">ng/µL</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="dilC2">목표 농도 (C₂)</label>
+          <div class="control">
+            <input id="dilC2" type="number" inputmode="decimal" step="any" min="0" value="10" placeholder="예: 10">
+            <div class="select-wrap">
+              <select id="dilC2u" aria-label="목표 농도 단위">
+                <option value="M">M</option>
+                <option value="mM" selected>mM</option>
+                <option value="uM">µM</option>
+                <option value="nM">nM</option>
+                <option value="pct">%</option>
+                <option value="mgmL">mg/mL</option>
+                <option value="ugmL">µg/mL</option>
+                <option value="nguL">ng/µL</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="dilV2">최종 부피 (V₂)</label>
+          <div class="control">
+            <input id="dilV2" type="number" inputmode="decimal" step="any" min="0" value="50" placeholder="예: 50">
+            <div class="select-wrap">
+              <select id="dilV2u" aria-label="부피 단위">
+                <option value="L">L</option>
+                <option value="mL" selected>mL</option>
+                <option value="uL">µL</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <p class="field-hint">% 는 w/v(100 mL에 녹아 있는 g) 기준입니다. M 계열(M·mM·µM·nM)과 질량 계열(%, mg/mL, µg/mL, ng/µL)은 서로 섞어 계산할 수 없습니다.</p>
+      </div>
+
+      <div class="card calc-result">
+        <div class="result-label">넣을 원액 부피 (V₁)</div>
+        <div class="result-main" aria-live="polite">
+          <span class="result-value" id="dilOutMain">—</span>
+          <span class="result-unit" id="dilOutUnit"></span>
+        </div>
+        <p class="result-sub" id="dilOutSub">값을 입력하면 바로 계산됩니다.</p>
+        <div class="result-rows">
+          <div class="result-row highlight"><span class="k">넣을 원액 부피 (V₁)</span><span class="v" id="dilOutStock">—</span></div>
+          <div class="result-row"><span class="k">추가할 용매 부피</span><span class="v" id="dilOutSolvent">—</span></div>
+          <div class="result-row"><span class="k">최종 부피 (V₂)</span><span class="v" id="dilOutTotal">—</span></div>
+          <div class="result-row"><span class="k">희석 배수 (C₁ ÷ C₂)</span><span class="v" id="dilOutFactor">—</span></div>
+        </div>
+        <div class="formula" id="dilFormula">V₁ = C₂ × V₂ ÷ C₁</div>
+        <div class="err" id="dilErr" role="alert" hidden></div>
+        <div class="biz-box">
+          <span class="biz-tag">실험 준비 · 견적 연결</span>
+          <p class="biz-text">희석·버퍼 제조에 필요한 시약과 피펫팁·튜브·플라스크를 랩프라우드에서 규격별로 찾아 한 번에 견적 문의하세요.</p>
+          <div class="biz-actions">
+            <a class="btn btn-catalog" href="https://labproud-shop.vercel.app/" target="_blank" rel="noopener">랩프라우드 카탈로그 <svg class="glyph" aria-hidden="true"><use href="#ic-external"></use></svg></a>
+            <a class="btn btn-ghost" href="tel:01066102589"><svg class="glyph" aria-hidden="true"><use href="#ic-phone"></use></svg>010-6610-2589</a>
+            <a class="btn btn-ghost" href="mailto:rabbitlabs808@gmail.com"><svg class="glyph" aria-hidden="true"><use href="#ic-mail"></use></svg>이메일 문의</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 몰농도 / 시약 질량 -->
+  <section class="calc-panel" id="panel-molarity" role="tabpanel" aria-labelledby="tab-molarity">
+    <div class="calc-grid">
+      <div class="card">
+        <div class="calc-head">
+          <span class="calc-num">02</span>
+          <div>
+            <h2>몰농도 / 시약 질량 계산기</h2>
+            <p class="formula-tag">m = C × V × MW</p>
+          </div>
+        </div>
+        <p class="calc-desc">원하는 몰농도(M)와 최종 부피(L)를 만들 때 저울로 달아야 할 시약 질량을 계산합니다.</p>
+        <div class="field">
+          <label for="molMw">분자량 (MW, g/mol)</label>
+          <input id="molMw" type="number" inputmode="decimal" step="any" min="0" value="58.44" placeholder="예: 58.44">
+          <p class="presets-label">자주 쓰는 시약 프리셋</p>
+          <div class="presets" id="molPresets" role="group" aria-label="시약 분자량 프리셋">
+            <button type="button" class="preset active" data-mw="58.44">NaCl 58.44</button>
+            <button type="button" class="preset" data-mw="121.14">Tris 121.14</button>
+            <button type="button" class="preset" data-mw="372.24">EDTA·2Na 372.24</button>
+            <button type="button" class="preset" data-mw="288.38">SDS 288.38</button>
+            <button type="button" class="preset" data-mw="180.16">Glucose 180.16</button>
+            <button type="button" class="preset" data-mw="238.30">HEPES 238.30</button>
+            <button type="button" class="preset" data-mw="74.55">KCl 74.55</button>
+            <button type="button" class="preset" data-mw="75.07">Glycine 75.07</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="molC">목표 농도 (C)</label>
+          <div class="control">
+            <input id="molC" type="number" inputmode="decimal" step="any" min="0" value="1" placeholder="예: 1">
+            <div class="select-wrap">
+              <select id="molCu" aria-label="목표 농도 단위">
+                <option value="M" selected>M</option>
+                <option value="mM">mM</option>
+                <option value="uM">µM</option>
+                <option value="nM">nM</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="molV">최종 부피 (V)</label>
+          <div class="control">
+            <input id="molV" type="number" inputmode="decimal" step="any" min="0" value="1" placeholder="예: 1">
+            <div class="select-wrap">
+              <select id="molVu" aria-label="최종 부피 단위">
+                <option value="L" selected>L</option>
+                <option value="mL">mL</option>
+                <option value="uL">µL</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <p class="field-hint">분자량은 일반적인 무수물·염 형태 기준 근사값입니다. 정확한 값은 시약병 라벨(COA)의 분자량을 확인하세요.</p>
+      </div>
+
+      <div class="card calc-result">
+        <div class="result-label">필요한 시약 질량</div>
+        <div class="result-main" aria-live="polite">
+          <span class="result-value" id="molOutMain">—</span>
+          <span class="result-unit" id="molOutUnit"></span>
+        </div>
+        <p class="result-sub" id="molOutSub">값을 입력하면 바로 계산됩니다.</p>
+        <div class="result-rows">
+          <div class="result-row highlight"><span class="k">필요 질량 (g)</span><span class="v" id="molOutG">—</span></div>
+          <div class="result-row"><span class="k">필요 질량 (mg)</span><span class="v" id="molOutMg">—</span></div>
+          <div class="result-row"><span class="k">필요 질량 (µg)</span><span class="v" id="molOutUg">—</span></div>
+          <div class="result-row"><span class="k">시약 몰수 (C × V)</span><span class="v" id="molOutMol">—</span></div>
+        </div>
+        <div class="formula" id="molFormula">m = C × V × MW</div>
+        <div class="err" id="molErr" role="alert" hidden></div>
+        <div class="biz-box">
+          <span class="biz-tag">실험 준비 · 견적 연결</span>
+          <p class="biz-text">NaCl·Tris·HEPES 등 시약과 저울·용기·시약병을 랩프라우드 카탈로그에서 확인하고 견적 문의하세요.</p>
+          <div class="biz-actions">
+            <a class="btn btn-catalog" href="https://labproud-shop.vercel.app/" target="_blank" rel="noopener">랩프라우드 카탈로그 <svg class="glyph" aria-hidden="true"><use href="#ic-external"></use></svg></a>
+            <a class="btn btn-ghost" href="tel:01066102589"><svg class="glyph" aria-hidden="true"><use href="#ic-phone"></use></svg>010-6610-2589</a>
+            <a class="btn btn-ghost" href="mailto:rabbitlabs808@gmail.com"><svg class="glyph" aria-hidden="true"><use href="#ic-mail"></use></svg>이메일 문의</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 RPM ↔ RCF -->
+  <section class="calc-panel" id="panel-rcf" role="tabpanel" aria-labelledby="tab-rcf">
+    <div class="calc-grid">
+      <div class="card">
+        <div class="calc-head">
+          <span class="calc-num">03</span>
+          <div>
+            <h2>원심분리 RPM ↔ RCF(×g) 변환기</h2>
+            <p class="formula-tag">RCF = 1.118 × 10⁻⁵ × r(cm) × RPM²</p>
+          </div>
+        </div>
+        <p class="calc-desc">원심분리기의 회전 속도(RPM)와 상대원심력(RCF, ×g)을 로터 반지름으로 서로 변환합니다.</p>
+        <div class="field">
+          <span class="field-label" id="rcfModeLabel">변환 방향</span>
+          <div class="seg" role="group" aria-labelledby="rcfModeLabel">
+            <button type="button" id="rcfModeRpm" data-rcf-mode="rpm2rcf" aria-pressed="true">RPM → RCF (×g)</button>
+            <button type="button" id="rcfModeRcf" data-rcf-mode="rcf2rpm" aria-pressed="false">RCF (×g) → RPM</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="rcfR">로터 반지름 (r)</label>
+          <div class="control">
+            <input id="rcfR" type="number" inputmode="decimal" step="any" min="0" value="8.5" placeholder="예: 8.5">
+            <div class="select-wrap">
+              <select id="rcfRu" aria-label="반지름 단위">
+                <option value="cm" selected>cm</option>
+                <option value="mm">mm</option>
+              </select>
+            </div>
+          </div>
+          <p class="presets-label">일반 로터 반지름 프리셋</p>
+          <div class="presets" id="rcfPresets" role="group" aria-label="로터 반지름 프리셋">
+            <button type="button" class="preset active" data-r="8.5">마이크로 원심분리기 8.5 cm</button>
+            <button type="button" class="preset" data-r="14">15/50 mL 스윙 14 cm</button>
+            <button type="button" class="preset" data-r="10">50 mL 고정각 10 cm</button>
+            <button type="button" class="preset" data-r="17">96웰 플레이트 스윙 17 cm</button>
+            <button type="button" class="preset" data-r="22">대용량 스윙 22 cm</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="rcfVal" id="rcfValLabel">회전 속도 (RPM)</label>
+          <input id="rcfVal" type="number" inputmode="decimal" step="any" min="0" value="12000" placeholder="예: 12000">
+        </div>
+        <p class="field-hint">로터의 <strong>최대 반지름(회전축 ~ 튜브 바닥)</strong> 기준으로 계산하세요. 로터·버킷마다 반지름이 다르므로 제조사 매뉴얼의 최대 RCF를 함께 확인하는 것이 안전합니다.</p>
+      </div>
+
+      <div class="card calc-result">
+        <div class="result-label" id="rcfOutLabel">상대원심력 (RCF)</div>
+        <div class="result-main" aria-live="polite">
+          <span class="result-value" id="rcfOutMain">—</span>
+          <span class="result-unit" id="rcfOutUnit"></span>
+        </div>
+        <p class="result-sub" id="rcfOutSub">값을 입력하면 바로 계산됩니다.</p>
+        <div class="result-rows">
+          <div class="result-row"><span class="k">로터 반지름 (r)</span><span class="v" id="rcfOutR">—</span></div>
+          <div class="result-row" id="rcfRowRpm"><span class="k">회전 속도</span><span class="v" id="rcfOutRpm">—</span></div>
+          <div class="result-row" id="rcfRowRcf"><span class="k">상대원심력</span><span class="v" id="rcfOutRcf">—</span></div>
+        </div>
+        <div class="formula" id="rcfFormula">RCF = 1.118 × 10⁻⁵ × r(cm) × RPM²</div>
+        <div class="err" id="rcfErr" role="alert" hidden></div>
+        <div class="biz-box">
+          <span class="biz-tag">실험 준비 · 견적 연결</span>
+          <p class="biz-text">원심분리 튜브(1.5/2 mL·15/50 mL)와 로터에 맞는 소모품을 랩프라우드에서 찾아 견적 문의하세요.</p>
+          <div class="biz-actions">
+            <a class="btn btn-catalog" href="https://labproud-shop.vercel.app/" target="_blank" rel="noopener">랩프라우드 카탈로그 <svg class="glyph" aria-hidden="true"><use href="#ic-external"></use></svg></a>
+            <a class="btn btn-ghost" href="tel:01066102589"><svg class="glyph" aria-hidden="true"><use href="#ic-phone"></use></svg>010-6610-2589</a>
+            <a class="btn btn-ghost" href="mailto:rabbitlabs808@gmail.com"><svg class="glyph" aria-hidden="true"><use href="#ic-mail"></use></svg>이메일 문의</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 PCR 마스터믹스 -->
+  <section class="calc-panel" id="panel-pcr" role="tabpanel" aria-labelledby="tab-pcr">
+    <div class="calc-grid">
+      <div class="card">
+        <div class="calc-head">
+          <span class="calc-num">04</span>
+          <div>
+            <h2>PCR 마스터믹스 계산기</h2>
+            <p class="formula-tag">총 필요량 = 1반응 부피 × 총 반응 수</p>
+          </div>
+        </div>
+        <p class="calc-desc">샘플 수와 여분(overage)을 반영해 1반응당 조성과 총 필요량을 계산합니다. 1반응 조성은 기본값을 자유롭게 수정할 수 있습니다.</p>
+        <div class="field">
+          <label for="pcrSamples">샘플 수 (반응 수)</label>
+          <input id="pcrSamples" type="number" inputmode="numeric" step="1" min="1" value="10" placeholder="예: 10">
+        </div>
+        <div class="field">
+          <span class="field-label">여분 버퍼 (overage)</span>
+          <div class="check-row">
+            <label class="check"><input type="checkbox" id="pcrExtra10"> +10% 여분</label>
+            <label class="check"><input type="checkbox" id="pcrExtra1" checked> +1 반응 여분 (NTC·피펫 손실 대비)</label>
+          </div>
+        </div>
+        <div class="field">
+          <label for="pcrTotal">총 반응 부피 (1반응, µL)</label>
+          <input id="pcrTotal" type="number" inputmode="decimal" step="any" min="0" value="25" placeholder="예: 25">
+        </div>
+        <div class="field">
+          <label for="pcrMm">2× Master Mix (µL / 1반응)</label>
+          <input id="pcrMm" type="number" inputmode="decimal" step="any" min="0" value="12.5">
+        </div>
+        <div class="field">
+          <label for="pcrF">F 프라이머 (µL / 1반응)</label>
+          <input id="pcrF" type="number" inputmode="decimal" step="any" min="0" value="1">
+        </div>
+        <div class="field">
+          <label for="pcrR">R 프라이머 (µL / 1반응)</label>
+          <input id="pcrR" type="number" inputmode="decimal" step="any" min="0" value="1">
+        </div>
+        <div class="field">
+          <label for="pcrT">Template DNA (µL / 1반응)</label>
+          <input id="pcrT" type="number" inputmode="decimal" step="any" min="0" value="2">
+        </div>
+        <div class="field">
+          <label for="pcrDw">Nuclease-free DW (µL / 1반응)</label>
+          <input id="pcrDw" type="number" inputmode="decimal" step="any" min="0" value="8.5" disabled>
+          <div class="check-row">
+            <label class="check"><input type="checkbox" id="pcrDwAuto" checked> DW 자동 계산 (총 반응 부피 − 나머지 성분 합)</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="card calc-result">
+        <div class="result-label">총 필요량</div>
+        <div class="result-main" aria-live="polite">
+          <span class="result-value" id="pcrMain">—</span>
+          <span class="result-unit">µL</span>
+        </div>
+        <p class="result-sub" id="pcrSummary">샘플 수를 입력하면 바로 계산됩니다.</p>
+        <div class="pcr-table-wrap">
+          <table class="pcr-table">
+            <thead>
+              <tr><th>성분</th><th>1반응 (µL)</th><th>총 필요량 (µL)</th></tr>
+            </thead>
+            <tbody id="pcrBody"></tbody>
+          </table>
+        </div>
+        <div class="formula" id="pcrFormula">총 필요량 = 1반응 부피 × 총 반응 수</div>
+        <div class="err" id="pcrErr" role="alert" hidden></div>
+        <div class="biz-box">
+          <span class="biz-tag">실험 준비 · 견적 연결</span>
+          <p class="biz-text">PCR 튜브·8-스트립·96웰 플레이트·피펫팁·프라이머를 랩프라우드에서 규격별로 확인하고 견적 문의하세요.</p>
+          <div class="biz-actions">
+            <a class="btn btn-catalog" href="https://labproud-shop.vercel.app/" target="_blank" rel="noopener">랩프라우드 카탈로그 <svg class="glyph" aria-hidden="true"><use href="#ic-external"></use></svg></a>
+            <a class="btn btn-ghost" href="tel:01066102589"><svg class="glyph" aria-hidden="true"><use href="#ic-phone"></use></svg>010-6610-2589</a>
+            <a class="btn btn-ghost" href="mailto:rabbitlabs808@gmail.com"><svg class="glyph" aria-hidden="true"><use href="#ic-mail"></use></svg>이메일 문의</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 OD260 -->
+  <section class="calc-panel" id="panel-od260" role="tabpanel" aria-labelledby="tab-od260">
+    <div class="calc-grid">
+      <div class="card">
+        <div class="calc-head">
+          <span class="calc-num">05</span>
+          <div>
+            <h2>OD260 핵산 농도 &amp; 단위 변환기</h2>
+            <p class="formula-tag">농도 = A260 × 계수 × 희석배수</p>
+          </div>
+        </div>
+        <p class="calc-desc">분광광도계 A260 값으로 dsDNA·ssDNA·RNA의 농도(ng/µL, µg/mL)를 계산하고, 길이를 입력하면 대략적인 몰농도(nM)까지 변환합니다.</p>
+        <div class="field">
+          <label for="odType">핵산 종류 (A260 계수)</label>
+          <div class="select-wrap" style="min-width:0;">
+            <select id="odType" aria-label="핵산 종류">
+              <option value="dsDNA" selected>dsDNA — 50 µg/mL · OD</option>
+              <option value="ssDNA">ssDNA — 33 µg/mL · OD</option>
+              <option value="RNA">RNA — 40 µg/mL · OD</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="odA260">A260 (흡광도)</label>
+          <input id="odA260" type="number" inputmode="decimal" step="any" min="0" value="0.5" placeholder="예: 0.5">
+        </div>
+        <div class="field">
+          <label for="odDil">희석배수 (dilution factor)</label>
+          <input id="odDil" type="number" inputmode="decimal" step="any" min="0" value="10" placeholder="예: 10">
+        </div>
+        <div class="field">
+          <label for="odLen" id="odLenLabel">길이 (bp, 선택 — nM 계산용)</label>
+          <input id="odLen" type="number" inputmode="numeric" step="1" min="1" placeholder="예: 1000 (비우면 nM 미계산)">
+        </div>
+        <p class="field-hint">A260은 0.1–1.0 범위에서 Beer–Lambert 선형 구간에 가장 잘 맞습니다. 1 ng/µL = 1 µg/mL 이며, 260 nm 계수는 일반적인 평균값(50/33/40)으로 염기조성·측정 기기에 따라 달라질 수 있습니다.</p>
+      </div>
+
+      <div class="card calc-result">
+        <div class="result-label">핵산 농도</div>
+        <div class="result-main" aria-live="polite">
+          <span class="result-value" id="odOutMain">—</span>
+          <span class="result-unit" id="odOutUnit">ng/µL</span>
+        </div>
+        <p class="result-sub" id="odOutSub">A260과 희석배수를 입력하면 바로 계산됩니다.</p>
+        <div class="result-rows">
+          <div class="result-row highlight"><span class="k">농도 (ng/µL)</span><span class="v" id="odOutNg">—</span></div>
+          <div class="result-row"><span class="k">농도 (µg/mL)</span><span class="v" id="odOutUg">—</span></div>
+          <div class="result-row"><span class="k">대략 농도 (nM)</span><span class="v" id="odOutNm">—</span></div>
+          <div class="result-row"><span class="k">A260 계수</span><span class="v" id="odOutFactor">—</span></div>
+        </div>
+        <div class="warn" id="odWarn" hidden></div>
+        <div class="formula" id="odFormula">농도 = A260 × 계수 × 희석배수</div>
+        <div class="err" id="odErr" role="alert" hidden></div>
+        <div class="biz-box">
+          <span class="biz-tag">실험 준비 · 견적 연결</span>
+          <p class="biz-text">UV 큐벳·마이크로볼륨 큐벳·나노드롭 계열 장비·핵산 정량 키트를 랩프라우드에서 확인하고 견적 문의하세요.</p>
+          <div class="biz-actions">
+            <a class="btn btn-catalog" href="https://labproud-shop.vercel.app/" target="_blank" rel="noopener">랩프라우드 카탈로그 <svg class="glyph" aria-hidden="true"><use href="#ic-external"></use></svg></a>
+            <a class="btn btn-ghost" href="tel:01066102589"><svg class="glyph" aria-hidden="true"><use href="#ic-phone"></use></svg>010-6610-2589</a>
+            <a class="btn btn-ghost" href="mailto:rabbitlabs808@gmail.com"><svg class="glyph" aria-hidden="true"><use href="#ic-mail"></use></svg>이메일 문의</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 래빗랩스 · 랩프라우드 견적 연결 -->
+  <section class="partner" aria-labelledby="partnerTitle">
+    <div class="partner-card">
+      <div class="partner-copy">
+        <span class="eyebrow light">래빗랩스 · 랩프라우드</span>
+        <h2 id="partnerTitle">계산이 끝났다면, 실험 준비물 견적도 한 번에</h2>
+        <p>42개 브랜드 1,000종 실험실 소모품·장비·시약을 규격별로 확인하고 견적 문의하세요. 가격은 표기하지 않으며, 규격·수량에 맞춰 담당자가 회신합니다.</p>
+        <div class="partner-actions">
+          <a class="btn btn-light" href="https://labproud-shop.vercel.app/" target="_blank" rel="noopener">랩프라우드 카탈로그 보기 <svg class="glyph" aria-hidden="true"><use href="#ic-external"></use></svg></a>
+          <a class="btn btn-outline-light" href="/">바이오허브 홈으로</a>
+        </div>
+      </div>
+      <div class="partner-contact">
+        <div class="pc-row"><span class="pc-label">상호</span><span>래빗랩스 (RabbitLabs)</span></div>
+        <div class="pc-row"><span class="pc-label">전화</span><a href="tel:01066102589">010-6610-2589</a></div>
+        <div class="pc-row"><span class="pc-label">이메일</span><a href="mailto:rabbitlabs808@gmail.com">rabbitlabs808@gmail.com</a></div>
+        <div class="pc-row"><span class="pc-label">주소</span><span>경기도 성남시 수정구 고등동 603, B156호</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>© 2026 바이오허브 BioHub · 래빗랩스 (RabbitLabs)</p>
+    <p class="foot-links"><a href="/">바이오허브 홈</a> · <a href="/calc.html">실험실 계산기</a> · <a href="https://labproud-shop.vercel.app/" target="_blank" rel="noopener">랩프라우드 카탈로그</a></p>
+    <p class="foot-note">계산 결과는 참고용입니다. 실제 실험 조건과 시약 제조사 안내를 함께 확인하세요. 입력한 값은 서버로 전송되지 않고 브라우저에서만 계산됩니다.</p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---------- Number helpers ---------- */
+  function readNum(el) {
+    var raw = String(el.value == null ? '' : el.value).replace(/,/g, '').trim();
+    if (raw === '') return null;
+    var n = Number(raw);
+    return Number.isFinite(n) ? n : NaN;
+  }
+
+  function fmt(x) {
+    if (typeof x !== 'number' || !Number.isFinite(x)) return '—';
+    var a = Math.abs(x);
+    if (a === 0) return '0';
+    if (a >= 1e12 || a < 1e-6) {
+      return x.toExponential(3).replace(/e([+-])(\d+)/, '×10^$1$2');
+    }
+    if (a >= 10000) {
+      return x.toLocaleString('ko-KR', { maximumFractionDigits: 1 });
+    }
+    var s;
+    if (a >= 1000) s = x.toFixed(1);
+    else if (a >= 100) s = x.toFixed(2);
+    else if (a >= 10) s = x.toFixed(3);
+    else if (a >= 1) s = x.toFixed(3);
+    else if (a >= 0.01) s = x.toFixed(4);
+    else s = x.toPrecision(3);
+    return s.replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '');
+  }
+
+  function setText(id, text) {
+    var el = $(id);
+    if (el) el.textContent = text;
+  }
+
+  function showErr(id, msg) {
+    var el = $(id);
+    if (!el) return;
+    if (!msg) {
+      el.hidden = true;
+      el.textContent = '';
+      return;
+    }
+    el.hidden = false;
+    el.textContent = msg;
+  }
+
+  function showWarn(id, msg) {
+    var el = $(id);
+    if (!el) return;
+    if (!msg) {
+      el.hidden = true;
+      el.textContent = '';
+      return;
+    }
+    el.hidden = false;
+    el.textContent = msg;
+  }
+
+  /* ---------- Tabs ---------- */
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.calc-tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.calc-panel'));
+
+  function selectTab(name, pushHash) {
+    tabBtns.forEach(function (b) {
+      var on = b.dataset.calc === name;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach(function (p) {
+      p.classList.toggle('active', p.id === 'panel-' + name);
+    });
+    if (pushHash !== false) {
+      try { history.replaceState(null, '', '#' + name); } catch (e) {}
+    }
+  }
+
+  tabBtns.forEach(function (b, i) {
+    b.addEventListener('click', function () { selectTab(b.dataset.calc); });
+    b.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      var next = (i + (e.key === 'ArrowRight' ? 1 : -1) + tabBtns.length) % tabBtns.length;
+      tabBtns[next].focus();
+      selectTab(tabBtns[next].dataset.calc);
+    });
+  });
+
+  var initialTab = String(location.hash || '').replace('#', '');
+  var tabNames = tabBtns.map(function (b) { return b.dataset.calc; });
+  selectTab(tabNames.indexOf(initialTab) !== -1 ? initialTab : 'dilution', false);
+
+  /* =====================================================
+     01. 희석 계산기  C1V1 = C2V2
+     ===================================================== */
+  var CONC = {
+    M:    { fam: 'mol',  k: 1 },
+    mM:   { fam: 'mol',  k: 1e-3 },
+    uM:   { fam: 'mol',  k: 1e-6 },
+    nM:   { fam: 'mol',  k: 1e-9 },
+    pct:  { fam: 'mass', k: 10 },     /* % w/v = g/100 mL = 10 g/L */
+    mgmL: { fam: 'mass', k: 1 },      /* g/L */
+    ugmL: { fam: 'mass', k: 1e-3 },   /* g/L */
+    nguL: { fam: 'mass', k: 1e-3 }    /* ng/µL = mg/L = 1e-3 g/L */
+  };
+  var CONC_LABEL = { M: 'M', mM: 'mM', uM: 'µM', nM: 'nM', pct: '%', mgmL: 'mg/mL', ugmL: 'µg/mL', nguL: 'ng/µL' };
+  var VOL = { L: 1, mL: 1e-3, uL: 1e-6 };
+  var VOL_LABEL = { L: 'L', mL: 'mL', uL: 'µL' };
+
+  function volEquiv(v1L, vu) {
+    if (vu === 'mL') return '= ' + fmt(v1L * 1e6) + ' µL';
+    if (vu === 'uL') return '= ' + fmt(v1L * 1e3) + ' mL';
+    return '= ' + fmt(v1L * 1e3) + ' mL';
+  }
+
+  function blankDilution(sub) {
+    setText('dilOutMain', '—');
+    setText('dilOutUnit', '');
+    setText('dilOutSub', sub);
+    setText('dilOutStock', '—');
+    setText('dilOutSolvent', '—');
+    setText('dilOutTotal', '—');
+    setText('dilOutFactor', '—');
+    setText('dilFormula', 'V₁ = C₂ × V₂ ÷ C₁');
+  }
+
+  function calcDilution() {
+    var c1 = readNum($('dilC1'));
+    var c2 = readNum($('dilC2'));
+    var v2 = readNum($('dilV2'));
+    var u1 = $('dilC1u').value;
+    var u2 = $('dilC2u').value;
+    var vu = $('dilV2u').value;
+
+    if (c1 === null || c2 === null || v2 === null) {
+      blankDilution('원액 농도 · 목표 농도 · 최종 부피를 입력하면 바로 계산됩니다.');
+      showErr('dilErr', '');
+      return;
+    }
+    if (Number.isNaN(c1) || Number.isNaN(c2) || Number.isNaN(v2) || c1 < 0 || c2 < 0 || v2 < 0) {
+      blankDilution('0 이상의 숫자를 입력하세요.');
+      showErr('dilErr', '농도와 부피에는 0 이상의 숫자만 입력할 수 있습니다.');
+      return;
+    }
+    if (c1 === 0 || c2 === 0 || v2 === 0) {
+      blankDilution('농도와 부피는 0보다 커야 합니다.');
+      showErr('dilErr', '농도와 최종 부피에는 0보다 큰 값을 입력하세요.');
+      return;
+    }
+    if (CONC[u1].fam !== CONC[u2].fam) {
+      blankDilution('단위 계열을 확인하세요.');
+      showErr('dilErr', '원액과 목표 농도의 단위 계열이 다릅니다. M 계열(M·mM·µM·nM) 또는 질량 계열(%, mg/mL, µg/mL, ng/µL)로 서로 맞춰 주세요.');
+      return;
+    }
+    var c1b = c1 * CONC[u1].k;
+    var c2b = c2 * CONC[u2].k;
+    if (c1b < c2b) {
+      blankDilution('희석할 수 없는 조건입니다.');
+      showErr('dilErr', '원액 농도(C₁)가 목표 농도(C₂)보다 낮아 희석할 수 없습니다. C₁ ≥ C₂ 조건을 확인하세요.');
+      return;
+    }
+    showErr('dilErr', '');
+    var v2L = v2 * VOL[vu];
+    var v1L = (c2b * v2L) / c1b;
+    var solventL = Math.max(0, v2L - v1L);
+    var v1 = v1L / VOL[vu];
+    var solvent = solventL / VOL[vu];
+    var factor = c1b / c2b;
+
+    setText('dilOutMain', fmt(v1));
+    setText('dilOutUnit', VOL_LABEL[vu]);
+    setText('dilOutSub', '원액 부피 ' + volEquiv(v1L, vu));
+    setText('dilOutStock', fmt(v1) + ' ' + VOL_LABEL[vu]);
+    setText('dilOutSolvent', fmt(solvent) + ' ' + VOL_LABEL[vu]);
+    setText('dilOutTotal', fmt(v2) + ' ' + VOL_LABEL[vu]);
+    setText('dilOutFactor', fmt(factor) + '배');
+    setText('dilFormula', 'V₁ = (C₂ × V₂) ÷ C₁ = (' + fmt(c2) + ' ' + CONC_LABEL[u2] + ' × ' + fmt(v2) + ' ' + VOL_LABEL[vu] + ') ÷ ' + fmt(c1) + ' ' + CONC_LABEL[u1] + ' = ' + fmt(v1) + ' ' + VOL_LABEL[vu]);
+  }
+
+  /* =====================================================
+     02. 몰농도 / 시약 질량  m = C × V × MW
+     ===================================================== */
+  function blankMolarity(sub) {
+    setText('molOutMain', '—');
+    setText('molOutUnit', '');
+    setText('molOutSub', sub);
+    setText('molOutG', '—');
+    setText('molOutMg', '—');
+    setText('molOutUg', '—');
+    setText('molOutMol', '—');
+    setText('molFormula', 'm = C × V × MW');
+  }
+
+  function calcMolarity() {
+    var mw = readNum($('molMw'));
+    var c = readNum($('molC'));
+    var v = readNum($('molV'));
+    var cu = $('molCu').value;
+    var vu = $('molVu').value;
+    var cf = { M: 1, mM: 1e-3, uM: 1e-6, nM: 1e-9 }[cu];
+    var vf = VOL[vu];
+
+    if (mw === null || c === null || v === null) {
+      blankMolarity('분자량 · 목표 농도 · 최종 부피를 입력하면 바로 계산됩니다.');
+      showErr('molErr', '');
+      return;
+    }
+    if (Number.isNaN(mw) || Number.isNaN(c) || Number.isNaN(v) || mw < 0 || c < 0 || v < 0) {
+      blankMolarity('0 이상의 숫자를 입력하세요.');
+      showErr('molErr', '분자량·농도·부피에는 0 이상의 숫자만 입력할 수 있습니다.');
+      return;
+    }
+    if (mw === 0 || c === 0 || v === 0) {
+      blankMolarity('0보다 큰 값을 입력하세요.');
+      showErr('molErr', '분자량·목표 농도·최종 부피에는 0보다 큰 값을 입력하세요.');
+      return;
+    }
+    showErr('molErr', '');
+
+    var moles = c * cf * v * vf;
+    var massG = moles * mw;
+    var mainVal, mainUnit;
+    if (massG >= 1) { mainVal = massG; mainUnit = 'g'; }
+    else if (massG >= 1e-3) { mainVal = massG * 1e3; mainUnit = 'mg'; }
+    else { mainVal = massG * 1e6; mainUnit = 'µg'; }
+
+    setText('molOutMain', fmt(mainVal));
+    setText('molOutUnit', mainUnit);
+    setText('molOutSub', 'm = ' + fmt(c) + ' ' + CONC_LABEL[cu] + ' × ' + fmt(v) + ' ' + VOL_LABEL[vu] + ' × ' + fmt(mw) + ' g/mol');
+    setText('molOutG', fmt(massG) + ' g');
+    setText('molOutMg', fmt(massG * 1e3) + ' mg');
+    setText('molOutUg', fmt(massG * 1e6) + ' µg');
+    setText('molOutMol', fmt(moles) + ' mol');
+    setText('molFormula', 'm = C × V × MW = (' + fmt(c) + ' ' + CONC_LABEL[cu] + ' × ' + fmt(v) + ' ' + VOL_LABEL[vu] + ') × ' + fmt(mw) + ' g/mol = ' + fmt(massG) + ' g');
+  }
+
+  /* =====================================================
+     03. 원심분리 RPM ↔ RCF
+     ===================================================== */
+  var rcfMode = 'rpm2rcf';
+
+  function blankRcf(sub) {
+    setText('rcfOutMain', '—');
+    setText('rcfOutUnit', '');
+    setText('rcfOutSub', sub);
+    setText('rcfOutR', '—');
+    setText('rcfOutRpm', '—');
+    setText('rcfOutRcf', '—');
+    setText('rcfFormula', rcfMode === 'rpm2rcf' ? 'RCF = 1.118 × 10⁻⁵ × r(cm) × RPM²' : 'RPM = √(RCF ÷ (1.118 × 10⁻⁵ × r(cm)))');
+  }
+
+  function calcRcf() {
+    var r = readNum($('rcfR'));
+    var x = readNum($('rcfVal'));
+    var ru = $('rcfRu').value;
+    var rcm = ru === 'mm' ? r / 10 : r;
+
+    if (r === null || x === null) {
+      blankRcf(rcfMode === 'rpm2rcf' ? '반지름과 RPM을 입력하면 바로 계산됩니다.' : '반지름과 RCF(×g)를 입력하면 바로 계산됩니다.');
+      showErr('rcfErr', '');
+      return;
+    }
+    if (Number.isNaN(r) || Number.isNaN(x) || r < 0 || x < 0) {
+      blankRcf('0 이상의 숫자를 입력하세요.');
+      showErr('rcfErr', '반지름과 회전 조건에는 0 이상의 숫자만 입력할 수 있습니다.');
+      return;
+    }
+    if (r === 0) {
+      blankRcf('반지름을 입력하세요.');
+      showErr('rcfErr', '로터 반지름(r)은 0보다 커야 합니다.');
+      return;
+    }
+    showErr('rcfErr', '');
+
+    var rcfVal, rpmVal;
+    if (rcfMode === 'rpm2rcf') {
+      rpmVal = x;
+      rcfVal = 1.118e-5 * rcm * rpmVal * rpmVal;
+      setText('rcfOutLabel', '상대원심력 (RCF)');
+      setText('rcfOutMain', fmt(rcfVal));
+      setText('rcfOutUnit', '×g');
+      setText('rcfOutSub', fmt(rpmVal) + ' RPM · r = ' + fmt(rcm) + ' cm');
+      setText('rcfFormula', 'RCF = 1.118 × 10⁻⁵ × r(cm) × RPM² = 1.118 × 10⁻⁵ × ' + fmt(rcm) + ' × ' + fmt(rpmVal) + '² = ' + fmt(rcfVal) + ' ×g');
+    } else {
+      rcfVal = x;
+      rpmVal = Math.sqrt(rcfVal / (1.118e-5 * rcm));
+      setText('rcfOutLabel', '회전 속도 (RPM)');
+      setText('rcfOutMain', fmt(rpmVal));
+      setText('rcfOutUnit', 'rpm');
+      setText('rcfOutSub', fmt(rcfVal) + ' ×g · r = ' + fmt(rcm) + ' cm');
+      setText('rcfFormula', 'RPM = √(RCF ÷ (1.118 × 10⁻⁵ × r(cm))) = √(' + fmt(rcfVal) + ' ÷ (1.118 × 10⁻⁵ × ' + fmt(rcm) + ')) = ' + fmt(rpmVal));
+    }
+    setText('rcfOutR', fmt(rcm) + ' cm');
+    setText('rcfOutRpm', fmt(rpmVal) + ' RPM');
+    setText('rcfOutRcf', fmt(rcfVal) + ' ×g');
+    $('rcfRowRpm').classList.toggle('highlight', rcfMode === 'rcf2rpm');
+    $('rcfRowRcf').classList.toggle('highlight', rcfMode === 'rpm2rcf');
+  }
+
+  function applyRcfMode(mode) {
+    rcfMode = mode;
+    var isRpm = mode === 'rpm2rcf';
+    $('rcfModeRpm').setAttribute('aria-pressed', isRpm ? 'true' : 'false');
+    $('rcfModeRcf').setAttribute('aria-pressed', isRpm ? 'false' : 'true');
+    setText('rcfValLabel', isRpm ? '회전 속도 (RPM)' : '상대원심력 (RCF, ×g)');
+    $('rcfVal').placeholder = isRpm ? '예: 12000' : '예: 13684';
+    // keep the numeric value as is, but switch direction meaning
+    calcRcf();
+  }
+
+  /* =====================================================
+     04. PCR 마스터믹스
+     ===================================================== */
+  var PCR_ROWS = [
+    { key: 'pcrMm', label: '2× Master Mix' },
+    { key: 'pcrF', label: 'F 프라이머' },
+    { key: 'pcrR', label: 'R 프라이머' },
+    { key: 'pcrT', label: 'Template DNA' },
+    { key: 'pcrDw', label: 'Nuclease-free DW' }
+  ];
+
+  function blankPcr(sub) {
+    $('pcrBody').innerHTML = '';
+    setText('pcrMain', '—');
+    setText('pcrSummary', sub);
+    setText('pcrFormula', '총 필요량 = 1반응 부피 × 총 반응 수');
+  }
+
+  function calcPcr() {
+    var autoDw = $('pcrDwAuto').checked;
+    var totalEl = $('pcrTotal');
+    var dwEl = $('pcrDw');
+    dwEl.disabled = autoDw;
+    totalEl.disabled = !autoDw;
+
+    var s = readNum($('pcrSamples'));
+    var extra10 = $('pcrExtra10').checked;
+    var extra1 = $('pcrExtra1').checked;
+
+    if (s === null) {
+      blankPcr('샘플 수를 입력하면 바로 계산됩니다.');
+      showErr('pcrErr', '');
+      return;
+    }
+    if (Number.isNaN(s) || !Number.isInteger(s) || s < 1) {
+      blankPcr('샘플 수를 확인하세요.');
+      showErr('pcrErr', '샘플 수는 1 이상의 정수로 입력하세요.');
+      return;
+    }
+    if (s > 1000) {
+      blankPcr('샘플 수가 너무 큽니다.');
+      showErr('pcrErr', '샘플 수는 1,000 이하로 입력하세요.');
+      return;
+    }
+
+    var vals = {};
+    for (var i = 0; i < PCR_ROWS.length; i++) {
+      var row = PCR_ROWS[i];
+      if (row.key === 'pcrDw' && autoDw) continue;
+      var val = readNum($(row.key));
+      if (val === null) {
+        blankPcr('1반응 성분 부피를 모두 입력하세요.');
+        showErr('pcrErr', row.label + ' 부피를 입력하세요.');
+        return;
+      }
+      if (Number.isNaN(val) || val < 0) {
+        blankPcr('0 이상의 숫자를 입력하세요.');
+        showErr('pcrErr', '성분 부피에는 0 이상의 숫자만 입력할 수 있습니다.');
+        return;
+      }
+      vals[row.key] = val;
+    }
+
+    var mm = vals.pcrMm, f = vals.pcrF, r = vals.pcrR, t = vals.pcrT;
+    var dw, totalVol;
+
+    if (autoDw) {
+      var tv = readNum(totalEl);
+      if (tv === null) {
+        blankPcr('총 반응 부피를 입력하세요.');
+        showErr('pcrErr', '총 반응 부피(1반응)를 입력하세요.');
+        return;
+      }
+      if (Number.isNaN(tv) || tv <= 0) {
+        blankPcr('총 반응 부피를 확인하세요.');
+        showErr('pcrErr', '총 반응 부피는 0보다 커야 합니다.');
+        return;
+      }
+      totalVol = tv;
+      dw = tv - (mm + f + r + t);
+      if (dw < -1e-9) {
+        blankPcr('DW가 음수가 됩니다.');
+        showErr('pcrErr', '총 반응 부피(' + fmt(tv) + ' µL)가 나머지 성분 합(' + fmt(mm + f + r + t) + ' µL)보다 작아 DW가 음수가 됩니다. 총 반응 부피나 성분 부피를 조정하세요.');
+        return;
+      }
+      if (dw < 0) dw = 0;
+      dwEl.value = fmt(dw);
+    } else {
+      var d = readNum(dwEl);
+      if (d === null) {
+        blankPcr('Nuclease-free DW 부피를 입력하세요.');
+        showErr('pcrErr', 'Nuclease-free DW 부피를 입력하세요.');
+        return;
+      }
+      if (Number.isNaN(d) || d < 0) {
+        blankPcr('0 이상의 숫자를 입력하세요.');
+        showErr('pcrErr', '성분 부피에는 0 이상의 숫자만 입력할 수 있습니다.');
+        return;
+      }
+      dw = d;
+      totalVol = mm + f + r + t + dw;
+    }
+
+    if (totalVol <= 0) {
+      blankPcr('성분 부피를 0보다 크게 입력하세요.');
+      showErr('pcrErr', '1반응 성분 부피의 합은 0보다 커야 합니다.');
+      return;
+    }
+    showErr('pcrErr', '');
+
+    var totalRx = s * (extra10 ? 1.1 : 1) + (extra1 ? 1 : 0);
+    var per = { pcrMm: mm, pcrF: f, pcrR: r, pcrT: t, pcrDw: dw };
+
+    var html = '';
+    for (var j = 0; j < PCR_ROWS.length; j++) {
+      var rr = PCR_ROWS[j];
+      var pv = per[rr.key];
+      html += '<tr><td class="pcr-name">' + rr.label + '</td><td>' + fmt(pv) + '</td><td>' + fmt(pv * totalRx) + '</td></tr>';
+    }
+    html += '<tr class="pcr-total"><td>총 반응 부피</td><td>' + fmt(totalVol) + '</td><td>' + fmt(totalVol * totalRx) + '</td></tr>';
+    $('pcrBody').innerHTML = html;
+
+    var extras = [];
+    if (extra10) extras.push('+10% 여분');
+    if (extra1) extras.push('+1 반응 여분');
+    setText('pcrMain', fmt(totalVol * totalRx));
+    setText('pcrSummary', '샘플 ' + fmt(s) + '개' + (extras.length ? ' · ' + extras.join(' · ') : '') + ' → 총 ' + fmt(totalRx) + '반응분');
+    setText('pcrFormula', '총 필요량 = 1반응 부피 × ' + fmt(totalRx) + '반응분' + (autoDw ? ' · DW = 총 반응 부피 − 나머지 성분 합' : ''));
+  }
+
+  /* =====================================================
+     05. OD260 핵산 농도 & 단위 변환
+     ===================================================== */
+  var OD = {
+    dsDNA: { f: 50, mw: 660, lenUnit: 'bp', label: 'dsDNA' },
+    ssDNA: { f: 33, mw: 330, lenUnit: 'nt', label: 'ssDNA' },
+    RNA:   { f: 40, mw: 340, lenUnit: 'nt', label: 'RNA' }
+  };
+
+  function blankOd(sub) {
+    setText('odOutMain', '—');
+    setText('odOutSub', sub);
+    setText('odOutNg', '—');
+    setText('odOutUg', '—');
+    setText('odOutNm', '—');
+    setText('odOutFactor', '—');
+    setText('odFormula', '농도 = A260 × 계수 × 희석배수');
+    showWarn('odWarn', '');
+  }
+
+  function calcOd() {
+    var type = $('odType').value;
+    var spec = OD[type];
+    var a = readNum($('odA260'));
+    var df = readNum($('odDil'));
+    var len = readNum($('odLen'));
+
+    setText('odLenLabel', '길이 (' + spec.lenUnit + ', 선택 — nM 계산용)');
+    $('odLen').placeholder = type === 'dsDNA' ? '예: 1000 (비우면 nM 미계산)' : '예: 1000 (비우면 nM 미계산)';
+
+    if (a === null || df === null) {
+      blankOd('A260과 희석배수를 입력하면 바로 계산됩니다.');
+      showErr('odErr', '');
+      return;
+    }
+    if (Number.isNaN(a) || Number.isNaN(df) || a < 0 || df < 0) {
+      blankOd('0 이상의 숫자를 입력하세요.');
+      showErr('odErr', 'A260과 희석배수에는 0 이상의 숫자만 입력할 수 있습니다.');
+      return;
+    }
+    if (df === 0) {
+      blankOd('희석배수를 확인하세요.');
+      showErr('odErr', '희석배수는 0보다 커야 합니다. (희석하지 않았다면 1을 입력하세요.)');
+      return;
+    }
+    var lengthOk = false;
+    if (len !== null) {
+      if (Number.isNaN(len) || len <= 0) {
+        blankOd('길이를 확인하세요.');
+        showErr('odErr', '길이는 0보다 큰 숫자(bp 또는 nt)로 입력하세요. 비워 두면 nM은 계산하지 않습니다.');
+        return;
+      }
+      lengthOk = true;
+    }
+    showErr('odErr', '');
+
+    var ng = a * spec.f * df;
+    var ug = ng; /* 1 ng/µL = 1 µg/mL */
+    var nM = lengthOk ? (ng * 1e6) / (spec.mw * len) : null;
+
+    setText('odOutMain', fmt(ng));
+    setText('odOutSub', '= ' + fmt(ug) + ' µg/mL (' + spec.label + ' · ' + spec.f + ' µg/mL·OD)');
+    setText('odOutNg', fmt(ng) + ' ng/µL');
+    setText('odOutUg', fmt(ug) + ' µg/mL');
+    setText('odOutNm', lengthOk ? fmt(nM) + ' nM' : '길이 입력 시 계산');
+    setText('odOutFactor', spec.f + ' µg/mL · OD');
+    setText('odFormula', '농도 = A260 × 계수 × 희석배수 = ' + fmt(a) + ' × ' + spec.f + ' × ' + fmt(df) + ' = ' + fmt(ng) + ' ng/µL' + (lengthOk ? ' · nM ≈ (' + fmt(ng) + ' × 10⁶) ÷ (' + spec.mw + ' × ' + fmt(len) + ') = ' + fmt(nM) + ' nM' : ''));
+
+    if (a > 1.5) {
+      showWarn('odWarn', 'A260이 1.5를 넘으면 Beer–Lambert 선형 구간을 벗어날 수 있습니다. 시료를 더 희석해 다시 측정하는 것을 권장합니다.');
+    } else if (a > 0 && a < 0.1) {
+      showWarn('odWarn', 'A260이 0.1보다 낮으면 측정 오차가 커질 수 있습니다. 가능하면 시료를 덜 희석해 다시 측정해 보세요.');
+    } else {
+      showWarn('odWarn', '');
+    }
+  }
+
+  /* ---------- Wire up inputs & presets ---------- */
+  function bindPanel(panelId, fn) {
+    var panel = $(panelId);
+    if (!panel) return;
+    panel.addEventListener('input', fn);
+    panel.addEventListener('change', fn);
+  }
+  bindPanel('panel-dilution', calcDilution);
+  bindPanel('panel-molarity', calcMolarity);
+  bindPanel('panel-rcf', calcRcf);
+  bindPanel('panel-pcr', calcPcr);
+  bindPanel('panel-od260', calcOd);
+
+  /* MW presets */
+  var molPresetBtns = Array.prototype.slice.call(document.querySelectorAll('#molPresets .preset'));
+  molPresetBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      $('molMw').value = btn.dataset.mw;
+      molPresetBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      calcMolarity();
+    });
+  });
+  $('molMw').addEventListener('input', function () {
+    var v = readNum($('molMw'));
+    molPresetBtns.forEach(function (b) {
+      b.classList.toggle('active', v !== null && Math.abs(v - Number(b.dataset.mw)) < 0.005);
+    });
+  });
+
+  /* RCF presets & mode */
+  var rcfPresetBtns = Array.prototype.slice.call(document.querySelectorAll('#rcfPresets .preset'));
+  rcfPresetBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      $('rcfR').value = btn.dataset.r;
+      $('rcfRu').value = 'cm';
+      rcfPresetBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      calcRcf();
+    });
+  });
+  $('rcfR').addEventListener('input', function () {
+    var v = readNum($('rcfR'));
+    var isCm = $('rcfRu').value === 'cm';
+    rcfPresetBtns.forEach(function (b) {
+      b.classList.toggle('active', isCm && v !== null && Math.abs(v - Number(b.dataset.r)) < 0.001);
+    });
+  });
+  $('rcfRu').addEventListener('change', function () {
+    var v = readNum($('rcfR'));
+    var isCm = $('rcfRu').value === 'cm';
+    rcfPresetBtns.forEach(function (b) {
+      b.classList.toggle('active', isCm && v !== null && Math.abs(v - Number(b.dataset.r)) < 0.001);
+    });
+  });
+  document.querySelectorAll('[data-rcf-mode]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyRcfMode(btn.dataset.rcfMode); });
+  });
+
+  /* Initial calculations */
+  calcDilution();
+  calcMolarity();
+  calcRcf();
+  calcPcr();
+  calcOd();
+})();
+</script>
+</body>
+</html>
