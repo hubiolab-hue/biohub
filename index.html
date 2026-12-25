@@ -1141,6 +1141,19 @@
   .quick-title { font-size: 14px; font-weight: 800; letter-spacing: -0.01em; }
   .quick-desc { font-size: 12px; color: var(--quiet); line-height: 1.42; }
   .quick-arrow { color: var(--faint); flex-shrink: 0; }
+
+  /* Static crawlable summary (shown until app JS replaces #appMain) */
+  .seo-fallback { display: grid; gap: 12px; padding: 18px 2px 36px; }
+  .seo-fallback h1 { font-size: 24px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.32; margin: 0 0 8px; }
+  .seo-fallback h2 { font-size: 15px; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 6px; }
+  .seo-fallback p { margin: 0; color: var(--quiet); font-size: 13.5px; line-height: 1.66; }
+  .seo-fallback p + p { margin-top: 6px; }
+  .seo-fallback ul { margin: 10px 0 0; padding-left: 18px; color: var(--quiet); font-size: 13px; line-height: 1.72; }
+  .seo-fallback li { margin-bottom: 3px; }
+  .seo-fallback a { color: var(--key); font-weight: 700; text-decoration: none; }
+  .seo-fallback a:hover { text-decoration: underline; }
+  .seo-card { background: var(--card); border-radius: 16px; padding: 16px; }
+  .seo-fallback strong { color: var(--text); font-weight: 800; }
 </style>
 
 <!-- Vercel Web Analytics (free Hobby plan) -->
@@ -1215,7 +1228,30 @@
   </div>
 </header>
 
-<main class="wrap" id="appMain"></main>
+<main class="wrap" id="appMain">
+  <!-- 크롤러(네이버 Yeti 등 JS 미실행)용 초기 시맨틱 요약. JS가 실행되면 render()가 이 영역을 동적 화면으로 교체합니다. -->
+  <div class="seo-fallback">
+    <section class="seo-card" aria-labelledby="seoTitle">
+      <h1 id="seoTitle">바이오허브 BioHub — 생명과학 뉴스·실험Q&amp;A·Bio마켓 포털</h1>
+      <p>바이오허브(BioHub)는 생명과학·바이오 분야 연구자가 매일 찾아보는 <strong>Bio뉴스 1,000건</strong>, 실험실 현장의 질문과 답을 모은 <strong>실험Q&amp;A 1,000건</strong>, 실험실 용품·장비·시약·소모품·서비스를 카테고리별로 정리한 <strong>Bio마켓 1,000개</strong>를 한 곳에서 제공하는 생명과학 포털입니다. 통합 검색으로 뉴스·질문·제품을 한 번에 찾고, 관심 항목은 북마크에 저장할 수 있습니다.</p>
+      <ul>
+        <li><a href="/?tab=news">Bio뉴스</a> — 최신연구·산업·임상·정책·이슈·칼럼 1,000건</li>
+        <li><a href="/?tab=qa">실험Q&amp;A</a> — 분자·피펫팅, PCR·qPCR, 단백질·발현, 동물·세포, 이미징·유세포 등 1,000건</li>
+        <li><a href="/?tab=market">Bio마켓</a> — 프로모션·장비·시약·소모품·서비스 1,000개 (가격 미표기 · 규격·수량별 견적 문의)</li>
+        <li><a href="/?tab=bookmarks">북마크</a> — 저장해 둔 뉴스·질문·제품 모아보기</li>
+      </ul>
+    </section>
+    <section class="seo-card" aria-labelledby="seoTools">
+      <h2 id="seoTools">실험실 필수 계산기 5종</h2>
+      <p>브라우저에서 설치 없이 무료로 계산하는 <a href="/calc.html">실험실 필수 계산기 5종</a>: 희석(C₁V₁=C₂V₂), 몰농도·시약 질량, 원심분리 RPM↔RCF(×g), PCR 마스터믹스, OD260 핵산 농도·nM 변환. 자주 묻는 질문(FAQ)도 같은 페이지에서 확인할 수 있습니다.</p>
+    </section>
+    <section class="seo-card" aria-labelledby="seoPartner">
+      <h2 id="seoPartner">랩프라우드 카탈로그 · 래빗랩스</h2>
+      <p>실험실 소모품·장비·시약 42개 브랜드 1,000여 품목은 <a href="https://labproud-shop.vercel.app/" target="_blank" rel="noopener">랩프라우드 카탈로그</a>에서 규격별로 확인할 수 있습니다. 가격은 표기하지 않으며, 규격과 수량을 남겨 주시면 담당자가 회신합니다.</p>
+      <p>견적·상담: 래빗랩스(RabbitLabs) · 전화 <a href="tel:01066102589">010-6610-2589</a> · 이메일 <a href="mailto:rabbitlabs808@gmail.com">rabbitlabs808@gmail.com</a> · 경기도 성남시 수정구 고등동 603, B156호</p>
+    </section>
+  </div>
+</main>
 
 <nav class="bottom-nav" aria-label="하단 메뉴">
   <button class="nav-btn active" data-tab="home">
@@ -1343,10 +1379,19 @@
 
   /* ---------- UI State ---------- */
   const VALID_TABS = new Set(['home', 'news', 'qa', 'market', 'saved']);
+  /* Deep link support: /?tab=news | qa | market | bookmarks (also accepts saved) */
+  const TAB_ALIAS = { home: 'home', news: 'news', qa: 'qa', market: 'market', saved: 'saved', bookmarks: 'saved' };
+  const urlTab = (() => {
+    try {
+      const raw = new URLSearchParams(location.search).get('tab');
+      if (!raw) return null;
+      return TAB_ALIAS[raw.trim().toLowerCase()] || null;
+    } catch { return null; }
+  })();
   const savedTab = (() => { try { return sessionStorage.getItem('biohub:tab'); } catch { return null; } })();
   const PAGE_STEP = 30;
   const state = {
-    tab: VALID_TABS.has(savedTab) ? savedTab : 'home',
+    tab: urlTab || (VALID_TABS.has(savedTab) ? savedTab : 'home'),
     heroIdx: 0,
     newsCat: '전체',
     qaCat: '전체',
@@ -1357,9 +1402,20 @@
     query: ''
   };
 
+  function syncTabUrl(tab) {
+    try {
+      const url = new URL(location.href);
+      if (tab === 'home') url.searchParams.delete('tab');
+      else url.searchParams.set('tab', tab === 'saved' ? 'bookmarks' : tab);
+      url.hash = '';
+      history.replaceState(null, '', url.pathname + url.search + url.hash);
+    } catch {}
+  }
+
   function setTab(tab) {
     state.tab = VALID_TABS.has(tab) ? tab : 'home';
     try { sessionStorage.setItem('biohub:tab', state.tab); } catch {}
+    syncTabUrl(state.tab);
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === state.tab));
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === state.tab));
     render();
@@ -2282,6 +2338,14 @@
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === state.tab));
   document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === state.tab));
   render();
+
+  /* Hash deep link from RSS/shares, e.g. /?tab=news#n1 */
+  (function openHashDeepLink() {
+    const m = /^#([nqm])[0-9]+$/.exec(location.hash || '');
+    if (!m) return;
+    const type = m[1] === 'n' ? 'news' : (m[1] === 'q' ? 'qa' : 'market');
+    openDetail(type, location.hash.slice(1));
+  })();
 })();
 </script>
 </body>

@@ -91,6 +91,54 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "C₁V₁=C₂V₂ 희석 계산에서 가장 자주 틀리는 단위는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "농도(C)끼리 같은 단위, 부피(V)끼리 같은 단위로 맞춰야 합니다. 예를 들어 100 mM 원액으로 10 mM 희석액 10 mL를 만들 때 V₁ = (10 mM × 10 mL) ÷ 100 mM = 1 mL이고, 여기에 용매 9 mL를 더합니다. mM과 µM, mL와 µL처럼 단위가 다르면 먼저 같은 단위로 환산한 뒤 식에 넣으세요. 1 M = 1,000 mM = 1,000,000 µM, 1 mL = 1,000 µL입니다. %(w/v)·%(v/v) 농도는 그대로 몰농도 식에 넣지 말고 필요한 경우 먼저 몰농도로 환산하며, 희석배수는 C₁ ÷ C₂(= V₂ ÷ V₁)로 계산합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "몰농도(M)와 노르말 농도(N), 필요한 시약 질량은 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "몰농도 M은 용액 1 L에 녹아 있는 용질의 몰수(mol/L)이고, 시약 질량(g) = 몰농도(M) × 부피(L) × 분자량(MW, g/mol)입니다. 예를 들어 0.5 M NaCl(MW 58.44) 용액 100 mL에는 0.5 × 0.1 × 58.44 ≈ 2.92 g이 필요합니다. 노르말 농도 N은 M에 당량수 n을 곱한 값(N = M × n)으로, HCl·NaOH는 n = 1, H₂SO₄는 n = 2이므로 1 M H₂SO₄는 2 N H₂SO₄입니다. 시약 라벨의 순도(%)와 수화물 여부(MW에 결정수 포함)도 함께 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "원심분리기 RPM을 RCF(×g)로 바꿀 때 로터 반지름은 어디서 재나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "RCF(×g) = 1.118 × 10⁻⁵ × r(cm) × RPM²이며, r은 회전축 중심에서 시료까지의 거리(cm)입니다. 로터 지름을 재서 반으로 나눈 값이 아니라, 회전축에서 원심분리 튜브까지의 반지름을 자로 재야 합니다. 고정각 로터는 축에서 튜브 바닥까지(최대 RCF), 스윙 버킷 로터는 완전히 펼쳐진 상태의 튜브 바닥까지를 측정하고, 평균 RCF가 필요하면 튜브 중앙 위치를 사용합니다. 1 mm = 0.1 cm, 1 inch = 2.54 cm로 환산하며, 각 로터 제조사가 제시한 최대 RCF와 최대 RPM을 넘지 않게 설정하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PCR 마스터믹스는 반응 수보다 얼마나 여분을 더 준비해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "피펫 손실과 반응 간 오차를 고려해 원하는 반응 수의 약 10%를 여분으로 더 준비하는 것이 일반적입니다. 반응 수가 적을 때는 10%에 더해 1반응 이상(NTC나 손실 대비)을 추가하는 것이 안전합니다. 예를 들어 20 µL 반응을 48개 할 때는 20 × 48 = 960 µL에 10%를 더해 약 1,056 µL를 만듭니다. 마스터믹스·프라이머·DW는 여분까지 포함해 한 번에 섞고, 템플릿 DNA는 각 반응에 따로 넣습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "OD260 1.0은 핵산 농도로 얼마이고, 어떤 환산 계수를 쓰나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "분광광도계에서 A260 = 1.0일 때의 농도는 dsDNA 50 µg/mL, ssDNA 33 µg/mL, RNA 40 µg/mL입니다. 따라서 농도 = A260 × 환산 계수 × 희석배수이며, 예를 들어 1:10 희석한 dsDNA 시료의 A260이 0.25라면 0.25 × 50 × 10 = 125 µg/mL(125 ng/µL)입니다. 순도는 A260/A280이 dsDNA 약 1.8, RNA 약 2.0인지 확인하고, 염·페놀 등 오염을 보는 A260/A230은 2.0 이상이 좋습니다. A260이 1.5를 넘으면 Beer–Lambert 선형 구간을 벗어날 수 있으므로 희석해 다시 측정하세요."
+      }
+    }
+  ]
+}
+</script>
 <!-- Vercel Web Analytics (free Hobby plan) -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -594,6 +642,18 @@
   .pc-label { flex: 0 0 48px; font-size: 11.5px; font-weight: 700; color: rgba(255, 255, 255, 0.62); }
   .pc-row a { color: #FFFFFF; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 
+  /* ---------- FAQ ---------- */
+  .faq { margin-top: 26px; }
+  .faq-head { margin-bottom: 12px; }
+  .faq-head h2 { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; margin: 8px 0 4px; }
+  .faq-head p { font-size: 13px; line-height: 1.6; color: var(--quiet); margin: 0; }
+  .faq-list { display: grid; gap: 10px; }
+  .faq-item { background: var(--card); border-radius: var(--radius-card); padding: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.035); }
+  .faq-q { font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.45; margin: 0 0 8px; color: var(--text); }
+  .faq-q .q { display: inline-block; color: var(--key); font-weight: 800; margin-right: 6px; }
+  .faq-a { font-size: 13px; line-height: 1.7; color: var(--quiet); margin: 0; }
+  .faq-a strong { color: var(--text); font-weight: 700; }
+
   .foot { margin-top: 24px; padding: 16px 2px 4px; border-top: 1px solid var(--line); font-size: 12px; color: var(--quiet); line-height: 1.7; }
   .foot p { margin: 0 0 6px; }
   .foot-links a { color: var(--key); font-weight: 600; text-decoration: none; }
@@ -1090,6 +1150,37 @@
         <div class="pc-row"><span class="pc-label">이메일</span><a href="mailto:rabbitlabs808@gmail.com">rabbitlabs808@gmail.com</a></div>
         <div class="pc-row"><span class="pc-label">주소</span><span>경기도 성남시 수정구 고등동 603, B156호</span></div>
       </div>
+    </div>
+  </section>
+
+  <!-- 자주 묻는 질문 (FAQ) -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="faq-head">
+      <span class="eyebrow">실험실 FAQ</span>
+      <h2 id="faqTitle">자주 묻는 질문 (FAQ)</h2>
+      <p>실험실에서 자주 검색하는 희석·몰농도·원심분리 RPM↔RCF·PCR 마스터믹스·OD260 핵산 정량의 기준을 정리했습니다.</p>
+    </div>
+    <div class="faq-list">
+      <article class="faq-item" id="faq-1">
+        <h3 class="faq-q"><span class="q">Q1.</span>C₁V₁=C₂V₂ 희석 계산에서 가장 자주 틀리는 단위는 무엇인가요?</h3>
+        <p class="faq-a">농도(C)끼리 같은 단위, 부피(V)끼리 같은 단위로 맞춰야 합니다. 예를 들어 100 mM 원액으로 10 mM 희석액 10 mL를 만들 때 V₁ = (10 mM × 10 mL) ÷ 100 mM = 1 mL이고, 여기에 용매 9 mL를 더합니다. mM과 µM, mL와 µL처럼 단위가 다르면 먼저 같은 단위로 환산한 뒤 식에 넣으세요. 1 M = 1,000 mM = 1,000,000 µM, 1 mL = 1,000 µL입니다. %(w/v)·%(v/v) 농도는 그대로 몰농도 식에 넣지 말고 필요한 경우 먼저 몰농도로 환산하며, 희석배수는 C₁ ÷ C₂(= V₂ ÷ V₁)로 계산합니다.</p>
+      </article>
+      <article class="faq-item" id="faq-2">
+        <h3 class="faq-q"><span class="q">Q2.</span>몰농도(M)와 노르말 농도(N), 필요한 시약 질량은 어떻게 계산하나요?</h3>
+        <p class="faq-a">몰농도 M은 용액 1 L에 녹아 있는 용질의 몰수(mol/L)이고, 시약 질량(g) = 몰농도(M) × 부피(L) × 분자량(MW, g/mol)입니다. 예를 들어 0.5 M NaCl(MW 58.44) 용액 100 mL에는 0.5 × 0.1 × 58.44 ≈ 2.92 g이 필요합니다. 노르말 농도 N은 M에 당량수 n을 곱한 값(N = M × n)으로, HCl·NaOH는 n = 1, H₂SO₄는 n = 2이므로 1 M H₂SO₄는 2 N H₂SO₄입니다. 시약 라벨의 순도(%)와 수화물 여부(MW에 결정수 포함)도 함께 확인하세요.</p>
+      </article>
+      <article class="faq-item" id="faq-3">
+        <h3 class="faq-q"><span class="q">Q3.</span>원심분리기 RPM을 RCF(×g)로 바꿀 때 로터 반지름은 어디서 재나요?</h3>
+        <p class="faq-a">RCF(×g) = 1.118 × 10⁻⁵ × r(cm) × RPM²이며, r은 회전축 중심에서 시료까지의 거리(cm)입니다. 로터 지름을 재서 반으로 나눈 값이 아니라, 회전축에서 원심분리 튜브까지의 반지름을 자로 재야 합니다. 고정각 로터는 축에서 튜브 바닥까지(최대 RCF), 스윙 버킷 로터는 완전히 펼쳐진 상태의 튜브 바닥까지를 측정하고, 평균 RCF가 필요하면 튜브 중앙 위치를 사용합니다. 1 mm = 0.1 cm, 1 inch = 2.54 cm로 환산하며, 각 로터 제조사가 제시한 최대 RCF와 최대 RPM을 넘지 않게 설정하세요.</p>
+      </article>
+      <article class="faq-item" id="faq-4">
+        <h3 class="faq-q"><span class="q">Q4.</span>PCR 마스터믹스는 반응 수보다 얼마나 여분을 더 준비해야 하나요?</h3>
+        <p class="faq-a">피펫 손실과 반응 간 오차를 고려해 원하는 반응 수의 약 10%를 여분으로 더 준비하는 것이 일반적입니다. 반응 수가 적을 때는 10%에 더해 1반응 이상(NTC나 손실 대비)을 추가하는 것이 안전합니다. 예를 들어 20 µL 반응을 48개 할 때는 20 × 48 = 960 µL에 10%를 더해 약 1,056 µL를 만듭니다. 마스터믹스·프라이머·DW는 여분까지 포함해 한 번에 섞고, 템플릿 DNA는 각 반응에 따로 넣습니다.</p>
+      </article>
+      <article class="faq-item" id="faq-5">
+        <h3 class="faq-q"><span class="q">Q5.</span>OD260 1.0은 핵산 농도로 얼마이고, 어떤 환산 계수를 쓰나요?</h3>
+        <p class="faq-a">분광광도계에서 A260 = 1.0일 때의 농도는 dsDNA 50 µg/mL, ssDNA 33 µg/mL, RNA 40 µg/mL입니다. 따라서 농도 = A260 × 환산 계수 × 희석배수이며, 예를 들어 1:10 희석한 dsDNA 시료의 A260이 0.25라면 0.25 × 50 × 10 = 125 µg/mL(125 ng/µL)입니다. 순도는 A260/A280이 dsDNA 약 1.8, RNA 약 2.0인지 확인하고, 염·페놀 등 오염을 보는 A260/A230은 2.0 이상이 좋습니다. A260이 1.5를 넘으면 Beer–Lambert 선형 구간을 벗어날 수 있으므로 희석해 다시 측정하세요.</p>
+      </article>
     </div>
   </section>
 
