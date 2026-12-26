@@ -1,6 +1,6 @@
 # 바이오허브 BioHub (biohub)
 
-생명과학·바이오 최신 소식(바이오동향 2,007건), 실험실 Q&A(실험Q&A 2,000건, 작성자 이름 없음), Bio물품 2,000개(가격 미표기·견적 문의)를 한 곳에서 찾아보는 생명과학 포털입니다. 래빗랩스(RabbitLabs)가 운영합니다.
+생명과학·바이오 최신 소식(바이오동향 2,007건), 실험실 Q&A(실험Q&A 2,000건, 작성자 이름 없음), Bio물품 10,000개(가격 미표기·견적 문의)를 한 곳에서 찾아보는 생명과학 포털입니다. 래빗랩스(RabbitLabs)가 운영합니다.
 
 - 라이브: https://biohub-three.vercel.app/
 - GitHub: https://github.com/hubiolab-hue/biohub
@@ -10,7 +10,8 @@
 
 | 경로 | 설명 |
 | --- | --- |
-| `index.html` | 바이오허브 BioHub 단일 페이지 (홈·바이오동향·실험Q&A·Bio물품·북마크, 상세 시트, 통합 검색). 미니앱 `mini-apps/biohub/index.html`을 공개 웹용으로 변환한 배포본 |
+| `index.html` | 바이오허브 BioHub 단일 페이지 (홈·바이오동향·실험Q&A·Bio물품·북마크, 상세 시트, 통합 검색). 미니앱 `mini-apps/biohub/index.html`을 공개 웹용으로 변환한 배포본. Bio물품은 `data/market.json`을 비동기로 불러옵니다(로딩 스켈레톤·실패 시 재시도 버튼·`#m10000` 딥링크 지원) |
+| `data/market.json` | Bio물품 카탈로그 전체 10,000건 (`m1`~`m10000`, 가격 미표기). 홈 미리보기·Bio물품 탭·통합 검색·북마크·딥링크 시 `fetch('./data/market.json')`으로 로드 |
 | `calc.html` | 실험실 필수 계산기 5종 (희석 C₁V₁=C₂V₂ · 몰농도/시약 질량 · 원심분리 RPM↔RCF · PCR 마스터믹스 · OD260 핵산 농도). 계산 결과 아래 랩프라우드 카탈로그·래빗랩스 견적 연결 |
 | `favicon.svg` | 파비콘 (현미경 아이콘) |
 | `robots.txt` | 크롤링 허용 + 사이트맵 위치 |
@@ -29,7 +30,8 @@
 
 ## 데이터·연락처
 
-- 바이오동향 2,007건 / 실험Q&A 2,000건 / Bio물품 2,000개 (가격 미표기), NOW 하이라이트 4개
+- 바이오동향 2,007건 / 실험Q&A 2,000건 / Bio물품 10,000개 (가격 미표기), NOW 하이라이트 4개
+- Bio물품 데이터 분리: `index.html`에는 `NEWS`(2,007건)·`SEED_QA`(2,000건)만 인라인이고, `MARKET`(10,000건)은 `data/market.json`에서 불러옵니다. 미니앱은 오프라인 단일 파일 환경이라 신규 8,000건을 사전+행 컴팩트 팩으로 인라인해 10,000개 전량을 탑재합니다.
 - 래빗랩스(RabbitLabs) — 전화 010-6610-2589 (`tel:01066102589`), 이메일 rabbitlabs808@gmail.com, 주소 경기도 성남시 수정구 고등동 603, B156호
 - 원본(미니앱) 소스: `mini-apps/biohub/index.html` — 공개 웹용 변경은 이 저장소의 `index.html`·`calc.html`에만 적용
 - 계산기 페이지: `https://biohub-three.vercel.app/calc.html` — SEO 메타·JSON-LD(WebApplication/Organization)·Vercel Web Analytics 포함
