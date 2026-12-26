@@ -6,7 +6,7 @@
     <description>생명과학 동향·실험Q&amp;A·Bio물품·실험실 필수 계산기 포털 - 래빗랩스 (보도·연구 소식을 요약·정리한 참고 콘텐츠이며 일부 항목은 예시 정리입니다)</description>
     <language>ko</language>
     <atom:link href="https://biohub-three.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0900</lastBuildDate>
     <generator>BioHub static site</generator>
     <item>
       <title>바이오허브 BioHub — 생명과학 동향·실험Q&amp;A·Bio물품 포털</title>
@@ -23,6 +23,62 @@
       <description>희석(C1V1=C2V2), 몰농도·시약 질량, 원심분리 RPM↔RCF(×g), PCR 마스터믹스, OD260 핵산 농도·nM 변환을 브라우저에서 무료로 계산하는 실험실 필수 계산기 5종.</description>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
       <category>계산기</category>
+    </item>
+    <item>
+      <title>뇌에 정착하는 CAR-T 설계…알츠하이머 생쥐 모델서 아밀로이드 제거</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261227-1</guid>
+      <description>Cell에 실린 생쥐 연구에서 CAR 신호 모티프를 조정한 '4X3' CAR-T 세포가 뇌에 20만 개 넘게 장기 정착했다. 아밀로이드베타를 겨냥한 버전은 플라크 제거와 인지 기능 개선을 보였지만 사람 대상 결과는 아직 없다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <category>최신연구</category>
+    </item>
+    <item>
+      <title>셀트리온 CT-P77·대웅제약 플로디시티닙…K바이오 자가면역 신약 개발 잰걸음</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261227-2</guid>
+      <description>셀트리온이 FcRn 억제제 CT-P77의 비임상 결과를 공개했고, 대웅제약은 JAK3·ITK·BTK 삼중 억제제 플로디시티닙 1상 완료를 내년 1분기 목표로 잡았다. 차바이오텍도 루푸스신염 후보물질로 정부 지원을 확보했다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <category>산업·임상</category>
+    </item>
+    <item>
+      <title>쇼그렌증후군 신약 '콘다야', 日서 중증도 구분 없이 허가…美는 중증만</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261227-3</guid>
+      <description>일본 후생노동성이 12월 24일 노바티스의 이아날루맙(콘다야)을 쇼그렌증후군 치료제로 승인했다. 같은 3상 데이터를 놓고 FDA는 중증 환자로 적응증을 한정해, 국내 심사에서 중등증 환자 평가가 관건이 됐다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <category>산업·임상</category>
+    </item>
+    <item>
+      <title>FDA, 이보네시맙+항암화학 EGFR 변이 폐암 허가 거절…중국 데이터 쏠림 지적</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261227-4</guid>
+      <description>FDA가 이보네시맙과 항암화학요법 병용요법의 EGFR 변이 비소세포폐암 적응증을 승인하지 않고 완전응답서한을 보냈다. 3상은 무진행생존을 개선했지만 전체생존 유의성과 안전성, 중국 편중 데이터가 문제로 제기됐다.</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <category>정책·이슈</category>
+    </item>
+    <item>
+      <title>박테리오파지 방어 유전자, 플라스미드 타고 세균끼리 퍼진다</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261227-5</guid>
+      <description>코펜하겐대 연구팀이 다양한 환경에서 얻은 세균 플라스미드 약 50만 개를 분석해, 항생제 내성 유전자보다 파지 방어 유전자가 더 흔하게 퍼져 있음을 확인했다. Nature Microbiology에 12월 24일 게재됐다.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>최신연구</category>
+    </item>
+    <item>
+      <title>[칼럼] 신약기업을 키운다면서 내쫓는 모순…'법차손' 규제와 K-바이오</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261227-6</guid>
+      <description>히트뉴스 조광연 기자가 기술특례상장으로 문을 열어 주고도 법차손 규정으로 상장 유지를 압박하는 제도의 모순을 짚었다. 적자기업과 부실기업을 구분하고 공시와 지배구조를 함께 높여야 한다는 제언이다.</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <category>칼럼</category>
+    </item>
+    <item>
+      <title>검체검사 위·수탁 제도 27년 만에 개편…검사료 구분지급·재위탁 제한</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261227-7</guid>
+      <description>보건복지부가 내년 1월 1일부터 위탁기관과 수탁기관에 검사료를 각각 직접 지급하는 구분지급을 시행한다. 27년 만의 개편으로, 재위탁은 4월 1일부터 원칙적으로 제한된다.</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <category>정책·이슈</category>
     </item>
     <item>
       <title>침 한 방울로 두경부암 98% 판별…그래핀·금 나노코랄·AI 결합 타액 진단</title>
@@ -84,65 +140,9 @@
       <title>AI가 가설 설정부터 논문 초안까지… 차세대 통합 연구 플랫폼 시범 가동</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n1</guid>
-      <description>[참고 정리 예시] 연구 가설 도출, 실험 프로토콜 설계, 데이터 해석을 한곳에서 연결하는 과학기술 AI 통합 환경이 공개됐다.</description>
+      <description>연구 가설 도출, 실험 프로토콜 설계, 데이터 해석을 한곳에서 연결하는 과학기술 AI 통합 환경이 공개됐다.</description>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
       <category>정책·이슈</category>
-    </item>
-    <item>
-      <title>간에만 모이던 mRNA 전달체, 폐 표적 지질나노입자(LNP) 설계 원리 규명</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n2</guid>
-      <description>[참고 정리 예시] 이온화 지질 비율과 표면 전하를 미세 조정해 폐 모세혈관 내피세포 전달 효율을 높인 연구가 주목받는다.</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <category>최신연구</category>
-    </item>
-    <item>
-      <title>분열을 멈춘 노화 세포, PET 영상으로 체내 위치 직접 식별</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n3</guid>
-      <description>[참고 정리 예시] 생체 내 노화 세포 특이적 대사 지표를 추적하는 방사성 프로브로 비침습 영상화에 성공했다.</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <category>최신연구</category>
-    </item>
-    <item>
-      <title>ADC 링커·페이로드 다변화… 차세대 이중항체 ADC 임상 파이프라인 급증</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n4</guid>
-      <description>[참고 정리 예시] 단일 표적 항체의 내성을 극복하기 위한 이중특이성 항체-약물접합체(ADC) 개발 경쟁이 본격화되고 있다.</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <category>산업·임상</category>
-    </item>
-    <item>
-      <title>면역조절물질 담지 나노 프리바이오틱스, 유산균 내 항균·면역 시너지 확인</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n5</guid>
-      <description>[참고 정리 예시] 기능성 물질을 나노고분자에 담아 유산균 내부로 전달하자 장내 균총 다양성과 면역 지표가 동시에 개선됐다.</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-      <category>최신연구</category>
-    </item>
-    <item>
-      <title>과학논문 속 "존재하지 않는 참고문헌" 주의보… 검증 루틴 3단계</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n6</guid>
-      <description>[참고 정리 예시] 생성형 AI 활용이 늘면서 가짜 인용이나 잘못된 수치 요약이 섞여 들어가는 사례를 막기 위한 현실적 점검법.</description>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
-      <category>칼럼</category>
-    </item>
-    <item>
-      <title>2027년 지역 자율형 R&amp;D 법제 시행… 바이오 거점별 과제 공모 체크포인트</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n7</guid>
-      <description>[참고 정리 예시] 지방 주도 과학기술혁신 체계가 본격 가동되면서 산·학·연 공동 컨소시엄 준비 전략이 중요해졌다.</description>
-      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
-      <category>정책·이슈</category>
-    </item>
-    <item>
-      <title>바이오 소부장 국산화 속도… 일회용 배양백·필터 공급망 다변화 확대</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n8</guid>
-      <description>[참고 정리 예시] 상업 생산 리스크를 줄이기 위해 세포배양 소모품과 멸균 필터의 이원화(dual sourcing)를 추진하는 기업이 늘었다.</description>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
-      <category>산업·임상</category>
     </item>
   </channel>
 </rss>
