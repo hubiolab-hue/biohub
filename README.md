@@ -32,7 +32,7 @@
 
 - 바이오동향 2,007건 / 실험Q&A 2,000건 / Bio물품 20,000개 (가격 미표기), NOW 하이라이트 4개
 - Bio물품 데이터 분리: `index.html`에는 `NEWS`(2,007건)·`SEED_QA`(2,000건)만 인라인이고, `MARKET`(20,000건)은 `data/market.json`에서 불러옵니다. 미니앱은 오프라인 단일 파일 환경이라 m2001~m20000(18,000건)을 사전+행 컴팩트 팩 2개(`MARKET_PACK`, `MARKET_PACK2`)로 인라인해 20,000개 전량을 탑재합니다.
-- Bio물품 분류 필터: 전체·프로모션·장비·시약·항체·소모품·서비스. 항체 4,000건은 Monoclonal/Polyclonal/Recombinant/Phospho-specific/Epitope Tag/Loading Control/Secondary/Isotype/Antibody Pair로 구성되며, 공급사는 v0-sciencebio.vercel.app의 제조사 디렉터리 197곳과 포스터 7곳(총 204곳) + 기존 지정 대리점 5곳입니다.
+- Bio물품 분류 필터: 전체·프로모션·장비·시약·항체·소모품·서비스. 항체 4,000건은 Monoclonal/Polyclonal/Recombinant/Phospho-specific/Epitope Tag/Loading Control/Secondary/Isotype/Antibody Pair로 구성되며(재조합 단백질 200건 별도), 공급사는 v0-sciencebio.vercel.app의 제조사 디렉터리 197곳과 포스터 7곳(총 204곳) + 기존 지정 대리점 5곳입니다.
 - 래빗랩스(RabbitLabs) — 전화 010-6610-2589 (`tel:01066102589`), 이메일 rabbitlabs808@gmail.com, 주소 경기도 성남시 수정구 고등동 603, B156호
 - 원본(미니앱) 소스: `mini-apps/biohub/index.html` — 공개 웹용 변경은 이 저장소의 `index.html`·`calc.html`에만 적용
 - 계산기 페이지: `https://biohub-three.vercel.app/calc.html` — SEO 메타·JSON-LD(WebApplication/Organization)·Vercel Web Analytics 포함
