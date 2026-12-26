@@ -3,7 +3,7 @@
   <channel>
     <title>바이오허브 BioHub</title>
     <link>https://biohub-three.vercel.app/</link>
-    <description>생명과학 뉴스·실험Q&amp;A·Bio마켓·실험실 필수 계산기 포털 - 래빗랩스</description>
+    <description>생명과학 뉴스·실험Q&amp;A·Bio마켓·실험실 필수 계산기 포털 - 래빗랩스 (보도·연구 소식을 요약·정리한 참고 콘텐츠이며 일부 항목은 예시 정리입니다)</description>
     <language>ko</language>
     <atom:link href="https://biohub-three.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0900</lastBuildDate>
@@ -84,7 +84,7 @@
       <title>AI가 가설 설정부터 논문 초안까지… 차세대 통합 연구 플랫폼 시범 가동</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n1</guid>
-      <description>연구 가설 도출, 실험 프로토콜 설계, 데이터 해석을 한곳에서 연결하는 과학기술 AI 통합 환경이 공개됐다.</description>
+      <description>[참고 정리 예시] 연구 가설 도출, 실험 프로토콜 설계, 데이터 해석을 한곳에서 연결하는 과학기술 AI 통합 환경이 공개됐다.</description>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
       <category>정책·이슈</category>
     </item>
@@ -92,7 +92,7 @@
       <title>간에만 모이던 mRNA 전달체, 폐 표적 지질나노입자(LNP) 설계 원리 규명</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n2</guid>
-      <description>이온화 지질 비율과 표면 전하를 미세 조정해 폐 모세혈관 내피세포 전달 효율을 높인 연구가 주목받는다.</description>
+      <description>[참고 정리 예시] 이온화 지질 비율과 표면 전하를 미세 조정해 폐 모세혈관 내피세포 전달 효율을 높인 연구가 주목받는다.</description>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
       <category>최신연구</category>
     </item>
@@ -100,7 +100,7 @@
       <title>분열을 멈춘 노화 세포, PET 영상으로 체내 위치 직접 식별</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n3</guid>
-      <description>생체 내 노화 세포 특이적 대사 지표를 추적하는 방사성 프로브로 비침습 영상화에 성공했다.</description>
+      <description>[참고 정리 예시] 생체 내 노화 세포 특이적 대사 지표를 추적하는 방사성 프로브로 비침습 영상화에 성공했다.</description>
       <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
       <category>최신연구</category>
     </item>
@@ -108,7 +108,7 @@
       <title>ADC 링커·페이로드 다변화… 차세대 이중항체 ADC 임상 파이프라인 급증</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n4</guid>
-      <description>단일 표적 항체의 내성을 극복하기 위한 이중특이성 항체-약물접합체(ADC) 개발 경쟁이 본격화되고 있다.</description>
+      <description>[참고 정리 예시] 단일 표적 항체의 내성을 극복하기 위한 이중특이성 항체-약물접합체(ADC) 개발 경쟁이 본격화되고 있다.</description>
       <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
       <category>산업·임상</category>
     </item>
@@ -116,7 +116,7 @@
       <title>면역조절물질 담지 나노 프리바이오틱스, 유산균 내 항균·면역 시너지 확인</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n5</guid>
-      <description>기능성 물질을 나노고분자에 담아 유산균 내부로 전달하자 장내 균총 다양성과 면역 지표가 동시에 개선됐다.</description>
+      <description>[참고 정리 예시] 기능성 물질을 나노고분자에 담아 유산균 내부로 전달하자 장내 균총 다양성과 면역 지표가 동시에 개선됐다.</description>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
       <category>최신연구</category>
     </item>
@@ -124,7 +124,7 @@
       <title>과학논문 속 "존재하지 않는 참고문헌" 주의보… 검증 루틴 3단계</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n6</guid>
-      <description>생성형 AI 활용이 늘면서 가짜 인용이나 잘못된 수치 요약이 섞여 들어가는 사례를 막기 위한 현실적 점검법.</description>
+      <description>[참고 정리 예시] 생성형 AI 활용이 늘면서 가짜 인용이나 잘못된 수치 요약이 섞여 들어가는 사례를 막기 위한 현실적 점검법.</description>
       <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
       <category>칼럼</category>
     </item>
@@ -132,7 +132,7 @@
       <title>2027년 지역 자율형 R&amp;D 법제 시행… 바이오 거점별 과제 공모 체크포인트</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n7</guid>
-      <description>지방 주도 과학기술혁신 체계가 본격 가동되면서 산·학·연 공동 컨소시엄 준비 전략이 중요해졌다.</description>
+      <description>[참고 정리 예시] 지방 주도 과학기술혁신 체계가 본격 가동되면서 산·학·연 공동 컨소시엄 준비 전략이 중요해졌다.</description>
       <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
       <category>정책·이슈</category>
     </item>
@@ -140,7 +140,7 @@
       <title>바이오 소부장 국산화 속도… 일회용 배양백·필터 공급망 다변화 확대</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n8</guid>
-      <description>상업 생산 리스크를 줄이기 위해 세포배양 소모품과 멸균 필터의 이원화(dual sourcing)를 추진하는 기업이 늘었다.</description>
+      <description>[참고 정리 예시] 상업 생산 리스크를 줄이기 위해 세포배양 소모품과 멸균 필터의 이원화(dual sourcing)를 추진하는 기업이 늘었다.</description>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
       <category>산업·임상</category>
     </item>
