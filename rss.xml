@@ -6,7 +6,7 @@
     <description>생명과학 동향·실험Q&amp;A·Bio물품·실험실 필수 계산기 포털 - 래빗랩스 (보도·연구 소식을 요약·정리한 참고 콘텐츠이며 일부 항목은 예시 정리입니다)</description>
     <language>ko</language>
     <atom:link href="https://biohub-three.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
     <generator>BioHub static site</generator>
     <item>
       <title>바이오허브 BioHub — 생명과학 동향·실험Q&amp;A·Bio물품 포털</title>
@@ -23,6 +23,62 @@
       <description>희석(C1V1=C2V2), 몰농도·시약 질량, 원심분리 RPM↔RCF(×g), PCR 마스터믹스, OD260 핵산 농도·nM 변환을 브라우저에서 무료로 계산하는 실험실 필수 계산기 5종.</description>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
       <category>계산기</category>
+    </item>
+    <item>
+      <title>구조광으로 시냅스 130nm까지…연세대, 초고해상도 뇌 영상 기술 'P-SALM' 개발</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261230-1</guid>
+      <description>연세대 전기전자공학부 김동현 교수팀이 구조광을 활용해 일반 형광 염료와 낮은 세기의 빛으로도 뇌 신경세포의 시냅스 관련 단백질 분포를 약 130nm 해상도로 구분하는 초고해상도 영상 기술 'P-SALM'을 개발했다. 생쥐 해마 신경세포에서 VGAT과 MAP2 신호를 분리해 관찰했고, 광학·포토닉스 분야 국제학술지 Laser &amp; Photonics Reviews 표지 논문으로 선정됐다.</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>최신연구</category>
+    </item>
+    <item>
+      <title>피 한 방울로 폐암 면역항암제 반응 예측…연세대, 'Tpctx 점수' 개발</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261230-2</guid>
+      <description>연세대 생화학과 홍승희 교수와 의과대학 임선민 교수 공동연구팀이 면역항암제를 받은 환자 484명의 데이터를 분석해, 혈액검사로 치료 효과와 생존 기간을 예측하는 유전자 지표 'Tpctx 점수'를 개발했다. 종양에 풍부한 '전구탈진 T세포(Tpex)' 관련 유전자 48개를 압축한 지표로, 기존 PD-L1 검사와 함께 쓰면 예측 성능이 높아졌다. (Cancer Cell 게재, 국내 특허 출원)</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>최신연구</category>
+    </item>
+    <item>
+      <title>삼성바이오에피스 키트루다 바이오시밀러 SB27, 美 FDA 본심사 착수</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261230-3</guid>
+      <description>FDA가 삼성바이오에피스의 키트루다(펨브롤리주맙) 바이오시밀러 후보 SB27의 바이오의약품 품목허가 신청서(BLA)를 정식 접수했다. 전이성 비편평 비소세포폐암 환자 555명 대상 3상에서 24주차 객관적 반응률이 34.6% 대 37.9%로 동등성 기준을 충족했고, 흑색종·두경부암 등 18개 적응증을 대상으로 신청했다.</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>산업·임상</category>
+    </item>
+    <item>
+      <title>올릭스, 황반변성 치료제 'OLX301A' 美 임상 2a상 승인</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261230-4</guid>
+      <description>올릭스가 노인성 황반변성 치료제 후보물질 OLX301A(물질명 OLX10212)의 미국 FDA 임상 2a상 시험계획(IND)을 승인받았다. 염증 반응과 망막세포 사멸에 관여하는 MyD88 유전자 발현을 억제하는 RNA 간섭(RNAi) 치료제로, 지도모양위축을 동반한 환자 64명을 대상으로 한다. 회사는 식약처에도 국내 2a상 계획을 신청했다.</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>산업·임상</category>
+    </item>
+    <item>
+      <title>CDMO 특별법 31일 시행…식약처, GMP 인증·원료물질 국산화 후속 지원</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261230-5</guid>
+      <description>바이오의약품 위탁개발생산(CDMO) 기업 등의 규제지원에 관한 특별법이 12월 31일 시행된다. 수출제조업 등록제와 GMP 적합인증의 법적 근거가 마련되고, 식약처는 이중항체·백신 GMP 인증체계와 원료물질 인증 표준 프로토콜 개발 등 후속 연구용역에 나선다. 원부자재 품질 검증 기반 구축에는 5년간 최대 454억 원을 투입한다.</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>정책·이슈</category>
+    </item>
+    <item>
+      <title>식약처, 합성 펩타이드·마이크로니들 등 신기술 의약품 품질 가이드라인 6종 발간</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261230-6</guid>
+      <description>식약처 식품의약품안전평가원이 합성 펩타이드·국소 안과용·방사성의약품 품질 가이드라인 3종과 의약품 추출물·침출물 평가 사례집, 마이크로니들 위험성 평가 사례집·품질 시험방법 정보자료집을 발간했다. 품목별 품질평가 기준과 허가 신청자료 작성 방법을 제시해 개발 초기 규제 불확실성을 줄이려는 취지다.</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>정책·이슈</category>
+    </item>
+    <item>
+      <title>[기고] K바이오 혁신신약, 아무도 가지 않은 길</title>
+      <link>https://biohub-three.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261230-7</guid>
+      <description>비보존그룹 이두현 회장이 전자신문 기고에서 비마약성 진통제 오피란제린(어나프라주)으로 38호 신약 허가를 받기까지의 15년 경험을 돌아보며, 퍼스트인클래스 혁신신약에는 좋은 과학을 가려내는 안목, 개발의 연속성, 긴 시간을 견디는 자본과 기업의 판단력이 함께 필요하다고 짚었다.</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>칼럼</category>
     </item>
     <item>
       <title>심근경색 후 혈관 재생 켜는 '후성유전학 스위치' PRMT1 찾았다</title>
@@ -80,68 +136,12 @@
       <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
       <category>칼럼</category>
     </item>
-<item>
+    <item>
       <title>장내미생물에 '블랙박스' 달았다…DNA 기록으로 100일간 진화 추적</title>
       <link>https://biohub-three.vercel.app/?tab=news</link>
       <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261228-1</guid>
       <description>KAIST 임성순 교수팀이 컬럼비아대와 함께 장내 세균의 CRISPR 배열에 환경 신호를 기록하는 '생물학적 블랙박스' 기술을 개발했다. Cas1-Cas2 기록 효율을 약 5배 높여 기록 세균 비율을 12%에서 62%로 올렸고, 생쥐에서 식이·항생제에 따른 100일간의 계보 변화를 추적했다. (Nature Chemical Biology, 12월 10일)</description>
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-      <category>최신연구</category>
-    </item>
-<item>
-      <title>헬리코박터균이 위 점막에 붙지 못하게…실험용 백신 맞은 생쥐서 위암 막았다</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261228-2</guid>
-      <description>스웨덴 우메오대 연구팀이 헬리코박터균의 위 점막 부착 단백질 BabA를 안정화한 실험용 백신을 개발해, 만성 감염 생쥐에서 위 염증을 줄이고 위암 발생을 막았다. Science Translational Medicine에 12월 23일 두 편으로 게재됐고 사람 대상 적용은 아직 전임상 단계다.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <category>최신연구</category>
-    </item>
-<item>
-      <title>리제네론, 'C5 siRNA+C5항체' PNH 3상 '공동1차 달성'…내년 승인 신청</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261228-3</guid>
-      <description>리제네론의 C5 siRNA 셈디시란과 C5 항체 포젤리맙 병용(셈디포즈)이 PNH 3상 ACCESS-1 코호트B에서 솔리리스 대비 비열등성을 확인하고 공동1차·주요 2차 종결점을 충족했다. 4주마다 피하주사하는 유지요법이며 미국 승인 신청은 2027년 목표다.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <category>산업·임상</category>
-    </item>
-<item>
-      <title>비만치료제 '무한경쟁'…이제는 '표적 더 늘린다'</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261228-4</guid>
-      <description>릴리의 GLP-1·GIP·글루카곤 삼중작용제 레타트루타이드가 3상 TRIUMPH-5에서 80주 후 체중을 평균 25.7% 줄여 젭바운드(20.3%)를 앞섰다. 한미약품·셀트리온·대원제약 등 국내 기업도 삼중·사중 작용제 개발에 속도를 내고 있다.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <category>산업·임상</category>
-    </item>
-<item>
-      <title>암환자 10명 중 7명은 5년 이상 생존…신규 환자 2.9%↓</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261228-5</guid>
-      <description>보건복지부와 국립암센터가 발표한 2024년 국가암등록통계에서 최근 5년 진단 암환자의 5년 상대생존율은 74.4%로 20년 전보다 20.2%p 올랐다. 2024년 신규 암환자는 28만 1,760명으로 전년보다 2.9% 줄었고, 암 사망률은 선진국 중 가장 낮았다.</description>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
-      <category>정책·이슈</category>
-    </item>
-<item>
-      <title>규제 빗장 푸는 美·유럽…K-바이오시밀러에 큰 장 열린다</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261228-6</guid>
-      <description>미국 의회가 상호교환성 별도 심사 폐지와 비교 유효성 임상 완화 등을 담은 법안을 통과시키고 유럽·캐나다·한국도 규제를 손보면서 바이오시밀러 개발 부담이 줄고 있다. 특허 절벽과 맞물려 삼성바이오에피스·셀트리온 등에 기회가 열린다는 분석이다.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <category>정책·이슈</category>
-    </item>
-<item>
-      <title>[LAWFIRM] 약가·관세·특허…제약바이오 법률 난제 해결</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261228-7</guid>
-      <description>동아일보 [LAWFIRM] 코너는 미국 의약품 관세와 생물보안법, 내년 4월 약가 재평가, 디지털의료제품법·CSO 신고제가 겹친 제약바이오 규제 환경을 짚었다. 법무법인 대륙아주의 헬스케어 전략센터가 규제·약가·통상·IP를 통합 자문하는 배경과 사례를 소개했다.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <category>칼럼</category>
-    </item>
-<item>
-      <title>뇌에 정착하는 CAR-T 설계…알츠하이머 생쥐 모델서 아밀로이드 제거</title>
-      <link>https://biohub-three.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-three.vercel.app/?tab=news#n-20261227-1</guid>
-      <description>Cell에 실린 생쥐 연구에서 CAR 신호 모티프를 조정한 '4X3' CAR-T 세포가 뇌에 20만 개 넘게 장기 정착했다. 아밀로이드베타를 겨냥한 버전은 플라크 제거와 인지 기능 개선을 보였지만 사람 대상 결과는 아직 없다.</description>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
       <category>최신연구</category>
     </item>
   </channel>
