@@ -4,4 +4,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://hubiolab-hue.github.io/biohub/sitemap.xml
+Sitemap: https://biohub-kr.vercel.app/sitemap.xml
