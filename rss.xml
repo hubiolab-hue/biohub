@@ -6,7 +6,7 @@
     <description>생명과학 동향·실험Q&amp;A·Bio물품·실험실 필수 계산기 포털 - 래빗랩스 (보도·연구 소식을 요약·정리한 참고 콘텐츠이며 일부 항목은 예시 정리입니다)</description>
     <language>ko</language>
     <atom:link href="https://biohub-kr.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
     <generator>BioHub static site</generator>
     <item>
       <title>바이오허브 BioHub — 생명과학 동향·실험Q&amp;A·Bio물품 포털</title>
@@ -23,6 +23,63 @@
       <description>희석(C1V1=C2V2), 몰농도·시약 질량, 원심분리 RPM↔RCF(×g), PCR 마스터믹스, OD260 핵산 농도·nM 변환을 브라우저에서 무료로 계산하는 실험실 필수 계산기 5종.</description>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
       <category>계산기</category>
+    </item>
+    
+    <item>
+      <title>서울대, 사람 골수 환경 구현한 '골수칩' 개발…54일간 혈액세포 생성 관찰</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261231-1</guid>
+      <description>서울대 연구진이 사람의 골수에서 혈액세포가 만들어지는 과정을 실험실에서 장기간 관찰할 수 있는 '인체 골수 온칩'을 개발했다. 펌프 없이 액체 압력으로 일정한 흐름을 유지하며 54일간 배양해 호중구와 적혈구로 자라는 세포 등 여러 계통의 혈액세포를 만들었고, 칩에서 나온 호중구의 식균 능력은 말초혈액 호중구와 비슷했다. (Advanced Science 게재)</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>최신연구</category>
+    </item>
+    <item>
+      <title>림프종 진단 후 뇌졸중 겪으면…전체 사망 2.28배·암 사망 2.06배</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261231-2</guid>
+      <description>삼성서울병원 연구팀이 국민건강보험공단·국가암등록·통계청 자료를 연계해 2015~2021년 림프종 환자 2만9,631명을 분석했다. 진단 후 새로 뇌졸중이 발생한 환자는 전체 사망 위험이 2.28배, 암 관련 사망 위험은 2.06배 높았고, 신규 뇌졸중의 약 35%가 진단 후 첫 6개월에 집중됐다. (Neurology 게재)</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>최신연구</category>
+    </item>
+    <item>
+      <title>이노벤트 '마즈두타이드', 위고비와 3상 맞대결…간지방 80.3%·체중 20% 감소</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261231-3</guid>
+      <description>중국 이노벤트가 GLP-1/글루카곤(GCG) 이중작용제 마즈두타이드(9mg)와 세마글루타이드(2.4mg)를 직접 비교한 3상 GLORY-3에서 마즈두타이드군의 간지방이 48주간 평균 80.3% 줄어 세마글루타이드군(65.9%)보다 컸고, 체중은 20.0% 대 15.1% 감소했다. 두 주요 종결점을 모두 충족했다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>산업·임상</category>
+    </item>
+    <item>
+      <title>큐로셀 CAR-T '림카토', 급여 적용 후 첫 상업 환자 투여</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261231-4</guid>
+      <description>큐로셀은 CD19 CAR-T 치료제 림카토(성분명 안발캅타젠오토류셀)를 건강보험 급여가 적용된 뒤 첫 상업 처방 환자에게 29일 투여했다고 30일 밝혔다. 국내 기업이 연구부터 임상, 품목허가, 급여 등재, 실제 환자 치료까지 이어낸 첫 CAR-T 치료제다.</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <category>산업·임상</category>
+    </item>
+    <item>
+      <title>美 FDA 실사 13곳 중 7곳 '공식 조치 필요'…K제약 제조 품질 비상</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261231-5</guid>
+      <description>FDA의 2026회계연도 국내 의약품 제조시설 실사 13건 중 7건(53.8%)이 최고 수위인 '공식 조치 필요(OAI)' 판정을 받았다. 전년(19.0%)의 3배 수준이고 전 세계 평균(15.8%)의 3.4배다. 이도팜·휴온스·케이엠제약 등 4개 공장은 수입경보로 미국 수출에 차질을 겪었다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>정책·이슈</category>
+    </item>
+    <item>
+      <title>식약처, GLP-1 비만약 오·남용 규제 확대…'에페' 포함·기전별 포괄 지정</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261231-6</guid>
+      <description>식약처가 GLP-1 계열 비만치료제를 오·남용우려의약품으로 지정하는 고시 개정안을 새로 마련했다. 기존 3개 성분(리라글루티드·세마글루티드·터제파타이드)에 한미약품 에페글레나타이드를 추가하고, GIP·글루카곤 등 다른 수용체와 함께 작용하는 차세대 비만약도 포괄 지정하는 방향이다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>정책·이슈</category>
+    </item>
+    <item>
+      <title>[기고] '스시자로'·'마라자로' 열풍과 의약품 병행수입</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261231-7</guid>
+      <description>권혜영 국가바이오혁신위원회 위원이 한국일보 기고에서 마운자로 등 비만약 해외 원정구매 열풍을 국가별 약가 차이와 독점적 공급구조에 대한 소비자 반응으로 보고, 품질관리와 책임 규정을 갖춘 의약품 병행수입을 제도권에서 허용하자고 제안했다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>칼럼</category>
     </item>
     <item>
       <title>구조광으로 시냅스 130nm까지…연세대, 초고해상도 뇌 영상 기술 'P-SALM' 개발</title>
@@ -86,62 +143,6 @@
       <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261229-1</guid>
       <description>숙명여대 배규운·성균관대 강종순 교수 공동연구팀이 심근경색 이후 심장 미세혈관 재생을 조절하는 단백질 PRMT1을 규명했다. PRMT1이 저산소 신호를 혈관 신생 유전자 발현으로 연결하며, 이를 없앤 생쥐는 심장 수축 기능 저하와 섬유화가 심해졌다. (Advanced Science 게재)</description>
       <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <category>최신연구</category>
-    </item>
-    <item>
-      <title>방사성 물질 붙인 CD73 항체…삼중음성 유방암 생쥐서 종양 사라져</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261229-2</guid>
-      <description>성균관대 의과대학·삼성서울병원 연구팀이 CD73을 겨냥하는 항체의 특정 부위에 방사성 물질 루테튬-177을 결합시켜 삼중음성 유방암 생쥐에 투여했다. 고용량군에서는 종양이 모두 사라지고 생존 기간도 길어졌다. (Cell Death Discovery 게재, 전임상)</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>최신연구</category>
-    </item>
-    <item>
-      <title>앱클론 CAR-T '네스페셀', 재발·불응성 림프종 2상서 완전관해 67%</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261229-3</guid>
-      <description>앱클론이 CD19 CAR-T 치료제 네스페셀(AT101)의 국내 임상 2상 최종 결과를 공시했다. 평가 대상 79명에서 객관적 반응률 86.08%, 완전관해율 67.09%로 기존 CD19 CAR-T 허가 임상보다 높은 수준이며, 회사는 식약처 품목허가 신청을 준비 중이다.</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>산업·임상</category>
-    </item>
-    <item>
-      <title>유한양행, 지아이이노베이션 알레르기 신약 3종 5,035억에 도입</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261229-4</guid>
-      <description>유한양행이 지아이이노베이션의 전임상 알레르기 후보물질 GI-305·GI-307·GI-308의 일본 제외 전 세계 권리를 최대 5,035억 원에 도입했다. 선급금 25억 원, 마일스톤 5,010억 원이며 IgE와 IL-4Rα를 동시에 겨냥하는 이중 표적 융합단백질이다.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <category>산업·임상</category>
-    </item>
-    <item>
-      <title>첨생법 임상연구 68건에도 유상 치료는 1건…'난치병 새 길' 상용화 첫걸음</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261229-5</guid>
-      <description>첨단재생바이오법 시행 뒤 임상연구는 68건 승인됐지만 유상 치료계획 승인은 1건에 그쳤다고 한국경제가 전했다. 오가노이드로 난치성 베체트 장염 궤양을 치유하는 등 성과가 나오는 한편, 실사용데이터를 품목허가에 연계하는 제도 정비가 과제로 꼽혔다.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <category>정책·이슈</category>
-    </item>
-    <item>
-      <title>내년 의약품·의료기기 수출 증가율 '반토막'…미국 현지생산·통상 부담</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261229-6</guid>
-      <description>한국보건산업진흥원 전망에서 2027년 의약품 수출은 8.2% 늘어난 129억 9,900만 달러, 의료기기는 4.0% 늘어난 67억 7,100만 달러로 올해 증가율의 절반 수준에 그친다. 미국 현지 생산 확대와 관세·약가 불확실성이 원인으로 꼽혔다.</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>정책·이슈</category>
-    </item>
-    <item>
-      <title>[IT과학칼럼] 다음 팬데믹 준비, 평시의 축적에 있다</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261229-7</guid>
-      <description>한국생명공학연구원 국가전임상시험지원센터장이 헤럴드경제 IT과학칼럼에서 감염병 대응은 평시에 쌓아 둔 전임상 인프라와 다부처 협력에 달려 있다고 짚었다. 휴먼오가노이드·장기칩, AI 가상세포를 접목해 인프라 활용도를 높여야 한다고 제안했다.</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
-      <category>칼럼</category>
-    </item>
-    <item>
-      <title>장내미생물에 '블랙박스' 달았다…DNA 기록으로 100일간 진화 추적</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261228-1</guid>
-      <description>KAIST 임성순 교수팀이 컬럼비아대와 함께 장내 세균의 CRISPR 배열에 환경 신호를 기록하는 '생물학적 블랙박스' 기술을 개발했다. Cas1-Cas2 기록 효율을 약 5배 높여 기록 세균 비율을 12%에서 62%로 올렸고, 생쥐에서 식이·항생제에 따른 100일간의 계보 변화를 추적했다. (Nature Chemical Biology, 12월 10일)</description>
-      <pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate>
       <category>최신연구</category>
     </item>
   </channel>
