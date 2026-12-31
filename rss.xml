@@ -6,7 +6,7 @@
     <description>생명과학 동향·실험Q&amp;A·Bio물품·실험실 필수 계산기 포털 - 래빗랩스 (보도·연구 소식을 요약·정리한 참고 콘텐츠이며 일부 항목은 예시 정리입니다)</description>
     <language>ko</language>
     <atom:link href="https://biohub-kr.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
     <generator>BioHub static site</generator>
     <item>
       <title>바이오허브 BioHub — 생명과학 동향·실험Q&amp;A·Bio물품 포털</title>
@@ -25,6 +25,62 @@
       <category>계산기</category>
     </item>
     
+    <item>
+      <title>도라지 뿌리 나노소포, 대장암 세포 성장 막았다…경희대, miR-166h 경로 규명</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20270101-1</guid>
+      <description>경희대 연구진이 도라지 뿌리에서 분리한 나노소포가 대장암 세포의 성장을 억제하는 경로를 밝혀 Pharmacological Research에 발표했다. 소포에 풍부한 식물 유래 짧은 리보핵산인 miR-166h가 SKI 단백질을 만드는 정보를 담은 전령 RNA에 직접 결합해 SKI 발현을 줄였고, 생쥐에 소포를 투여하자 종양 성장이 억제됐다.</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>최신연구</category>
+    </item>
+    <item>
+      <title>DNA 주형 없이 일주일 만에…日 연구진, 화학합성 mRNA 암백신 가능성 열어</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20270101-2</guid>
+      <description>일본 나고야대·니가타대 등 연구진이 DNA 주형 없이 화학 합성으로 mRNA 백신을 만들고 정제하는 방법을 개발했다. 정확한 위치에 화학 변형을 넣고, 캡 구조만 골라낼 수 있는 태그를 활용해 한 주 안에 제조가 가능해졌다. 생쥐 대장암 모델에서 종양 신항원을 코딩하는 이 mRNA가 종양 성장을 늦췄다. (미국화학회지 JACS 게재)</description>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>최신연구</category>
+    </item>
+    <item>
+      <title>셀트리온, 스테키마 오토인젝터 90mg 국내 품목허가…스텔라라 시밀러 제형 확대</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20270101-3</guid>
+      <description>셀트리온이 식약처에서 우스테키누맙 바이오시밀러 '스테키마'의 오토인젝터(자동주사제) 제형인 90mg '스테키마펜주'에 대한 국내 품목허가를 받았다. 적응증은 판상 건선, 건선성 관절염, 크론병, 궤양성 대장염 등이다. 기존 정맥주사 130mg과 피하주사 프리필드시린지 45·90mg에 자가투여 옵션이 더해졌다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>산업·임상</category>
+    </item>
+    <item>
+      <title>美 FDA, 2026년 신약 61개 승인 '역대 최다'…희귀질환·항암·비만이 이끌었다</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20270101-4</guid>
+      <description>미국 FDA 의약품평가연구센터(CDER)가 2026년에 신약 61개를 승인해 2018년(59개)을 넘어 단일 연도 최다 기록을 세웠다. 생물의약품평가연구센터(CBER)의 신규 생물의약품을 합치면 12월 21일 기준 최소 69개다. CDER 승인의 절반 이상(30개)이 희귀질환 치료제였다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>산업·임상</category>
+    </item>
+    <item>
+      <title>2027년 제약 정책 대전환…제네릭 약가 45%·AI 허가심사 도입·약국 환산지수 인상</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20270101-5</guid>
+      <description>2027년에는 제네릭 약가 산정률이 53.55%에서 45%로 낮아지고 4월부터 기등재 의약품 1차 약가 조정이 시작된다. 식약처는 2026~2028년 223억 원을 들여 AI 허가·심사 체계를 구축하며 신약 심사 240일 이내를 목표로 한다. 약국 요양급여 환산지수는 1월 1일부터 109.4원으로 3.7% 오른다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>정책·이슈</category>
+    </item>
+    <item>
+      <title>정부, 'K-바이오·백신 7호 펀드' 1,886억 우선결성…임상 3상 특화펀드까지 3,886억 가동</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20270101-6</guid>
+      <description>보건복지부가 K-바이오·백신 7호 펀드를 1,886억 원 규모로 우선결성하고, 국내 첫 임상 3상 특화펀드를 2,000억 원 규모로 최종결성해 총 3,886억 원의 신규 투자 재원을 즉시 가동한다고 12월 31일 밝혔다. 7호 펀드 최종 결성이 끝나면 기존 1~6호(5,796억 원)를 포함한 바이오 정책펀드 누적 규모가 1조 원을 넘어설 전망이다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>정책·이슈</category>
+    </item>
+    <item>
+      <title>[데스크칼럼] 새해 미국 땅에 깃발 꽂을 K-신약…케이캡·리보세라닙·TG-C</title>
+      <link>https://biohub-kr.vercel.app/?tab=news</link>
+      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20270101-7</guid>
+      <description>아이뉴스24 데스크칼럼은 2027년 FDA 문턱을 넘을 국산 신약 후보로 HK이노엔의 위식도역류질환 신약 케이캡(1월 허가 결정), HLB 간암 신약 리보세라닙(4월 9일 PDUFA), 코오롱티슈진 골관절염 치료제 TG-C를 꼽았다. 케이캡은 107개국 진출을 조기 달성했고, 미국 허가를 받으면 다케다 보퀘즈나에 이어 두 번째 P-CAB 제제가 된다.</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>칼럼</category>
+    </item>
     <item>
       <title>서울대, 사람 골수 환경 구현한 '골수칩' 개발…54일간 혈액세포 생성 관찰</title>
       <link>https://biohub-kr.vercel.app/?tab=news</link>
@@ -87,62 +143,6 @@
       <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261230-1</guid>
       <description>연세대 전기전자공학부 김동현 교수팀이 구조광을 활용해 일반 형광 염료와 낮은 세기의 빛으로도 뇌 신경세포의 시냅스 관련 단백질 분포를 약 130nm 해상도로 구분하는 초고해상도 영상 기술 'P-SALM'을 개발했다. 생쥐 해마 신경세포에서 VGAT과 MAP2 신호를 분리해 관찰했고, 광학·포토닉스 분야 국제학술지 Laser &amp; Photonics Reviews 표지 논문으로 선정됐다.</description>
       <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>최신연구</category>
-    </item>
-    <item>
-      <title>피 한 방울로 폐암 면역항암제 반응 예측…연세대, 'Tpctx 점수' 개발</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261230-2</guid>
-      <description>연세대 생화학과 홍승희 교수와 의과대학 임선민 교수 공동연구팀이 면역항암제를 받은 환자 484명의 데이터를 분석해, 혈액검사로 치료 효과와 생존 기간을 예측하는 유전자 지표 'Tpctx 점수'를 개발했다. 종양에 풍부한 '전구탈진 T세포(Tpex)' 관련 유전자 48개를 압축한 지표로, 기존 PD-L1 검사와 함께 쓰면 예측 성능이 높아졌다. (Cancer Cell 게재, 국내 특허 출원)</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>최신연구</category>
-    </item>
-    <item>
-      <title>삼성바이오에피스 키트루다 바이오시밀러 SB27, 美 FDA 본심사 착수</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261230-3</guid>
-      <description>FDA가 삼성바이오에피스의 키트루다(펨브롤리주맙) 바이오시밀러 후보 SB27의 바이오의약품 품목허가 신청서(BLA)를 정식 접수했다. 전이성 비편평 비소세포폐암 환자 555명 대상 3상에서 24주차 객관적 반응률이 34.6% 대 37.9%로 동등성 기준을 충족했고, 흑색종·두경부암 등 18개 적응증을 대상으로 신청했다.</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>산업·임상</category>
-    </item>
-    <item>
-      <title>올릭스, 황반변성 치료제 'OLX301A' 美 임상 2a상 승인</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261230-4</guid>
-      <description>올릭스가 노인성 황반변성 치료제 후보물질 OLX301A(물질명 OLX10212)의 미국 FDA 임상 2a상 시험계획(IND)을 승인받았다. 염증 반응과 망막세포 사멸에 관여하는 MyD88 유전자 발현을 억제하는 RNA 간섭(RNAi) 치료제로, 지도모양위축을 동반한 환자 64명을 대상으로 한다. 회사는 식약처에도 국내 2a상 계획을 신청했다.</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>산업·임상</category>
-    </item>
-    <item>
-      <title>CDMO 특별법 31일 시행…식약처, GMP 인증·원료물질 국산화 후속 지원</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261230-5</guid>
-      <description>바이오의약품 위탁개발생산(CDMO) 기업 등의 규제지원에 관한 특별법이 12월 31일 시행된다. 수출제조업 등록제와 GMP 적합인증의 법적 근거가 마련되고, 식약처는 이중항체·백신 GMP 인증체계와 원료물질 인증 표준 프로토콜 개발 등 후속 연구용역에 나선다. 원부자재 품질 검증 기반 구축에는 5년간 최대 454억 원을 투입한다.</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-      <category>정책·이슈</category>
-    </item>
-    <item>
-      <title>식약처, 합성 펩타이드·마이크로니들 등 신기술 의약품 품질 가이드라인 6종 발간</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261230-6</guid>
-      <description>식약처 식품의약품안전평가원이 합성 펩타이드·국소 안과용·방사성의약품 품질 가이드라인 3종과 의약품 추출물·침출물 평가 사례집, 마이크로니들 위험성 평가 사례집·품질 시험방법 정보자료집을 발간했다. 품목별 품질평가 기준과 허가 신청자료 작성 방법을 제시해 개발 초기 규제 불확실성을 줄이려는 취지다.</description>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
-      <category>정책·이슈</category>
-    </item>
-    <item>
-      <title>[기고] K바이오 혁신신약, 아무도 가지 않은 길</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261230-7</guid>
-      <description>비보존그룹 이두현 회장이 전자신문 기고에서 비마약성 진통제 오피란제린(어나프라주)으로 38호 신약 허가를 받기까지의 15년 경험을 돌아보며, 퍼스트인클래스 혁신신약에는 좋은 과학을 가려내는 안목, 개발의 연속성, 긴 시간을 견디는 자본과 기업의 판단력이 함께 필요하다고 짚었다.</description>
-      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
-      <category>칼럼</category>
-    </item>
-    <item>
-      <title>심근경색 후 혈관 재생 켜는 '후성유전학 스위치' PRMT1 찾았다</title>
-      <link>https://biohub-kr.vercel.app/?tab=news</link>
-      <guid isPermaLink="false">https://biohub-kr.vercel.app/?tab=news#n-20261229-1</guid>
-      <description>숙명여대 배규운·성균관대 강종순 교수 공동연구팀이 심근경색 이후 심장 미세혈관 재생을 조절하는 단백질 PRMT1을 규명했다. PRMT1이 저산소 신호를 혈관 신생 유전자 발현으로 연결하며, 이를 없앤 생쥐는 심장 수축 기능 저하와 섬유화가 심해졌다. (Advanced Science 게재)</description>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
       <category>최신연구</category>
     </item>
   </channel>
